@@ -1,4 +1,5 @@
 import unicodedata
+from luat import LUAT
 
 def pt_cau(text):
     text = text.lower().strip()
@@ -48,52 +49,6 @@ def tra_loi(cau_hoi):
     phan_hoi = LUAT[y_dinh]["tra_loi"]
     return phan_hoi 
 
-LUAT = {"chao": {"mau": ["xin chào", "chào", "hello","hi", "chào bot"],"tra_loi": "Xin chào! Mình là Python Bot."},
-        "hoi_ten": { "mau": [
-            "bạn tên gì",
-            "tên bạn là gì",
-            "bạn tên là gì",
-            "tên của bạn"
-        ],
-        "tra_loi": "Mình tên là Python Bot."
-    },
-
-    "hoi_chuc_nang": {
-        "mau": [
-            "bạn làm được gì",
-            "bạn có thể làm gì",
-            "giúp tôi"
-        ],
-        "tra_loi": "Mình có thể trò chuyện và giải đáp câu hỏi Python đơn giản."
-    },
-
-    "hoi_python": {
-        "mau": [
-            "python là gì",
-            "học python",
-            "ngôn ngữ python"
-        ],
-        "tra_loi": "Python là một ngôn ngữ lập trình có cú pháp dễ đọc."
-    },
-
-    "cam_on": {
-        "mau": [
-            "cảm ơn",
-            "thank you",
-            "thanks"
-        ],
-        "tra_loi": "Không có gì!"
-    },
-
-    "tam_biet": {
-        "mau": [
-            "tạm biệt",
-            "bye"
-        ],
-        "tra_loi": "Hẹn gặp lại!"
-    }
-}
-    
 
 def main():
     print("ChatBot Ai")
