@@ -1,0 +1,61 @@
+{
+  "chao": {
+    "mau": ["xin chào", "chào", "chào bot", "hello", "hi"],
+    "tra_loi": [
+      "Xin chào {ten}! Mình có thể giúp gì cho bạn?",
+      "Chào {ten}! Hôm nay bạn muốn hỏi điều gì?",
+      "Rất vui được trò chuyện cùng {ten}!"
+    ],
+    "tra_loi_phu_dinh": [
+      "Mình hiểu, bạn đang phủ định lời chào."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu, bạn không phủ nhận lời chào."
+    ]
+  },
+  "hoi_ten_bot": {
+    "mau": ["bạn tên gì", "tên bạn là gì", "bạn tên là gì"],
+    "tra_loi": [
+      "Mình tên là Python Bot.",
+      "Bạn cứ gọi mình là Python Bot nhé!",
+      "Mình là Python Bot, chatbot đang được xây dựng bằng Python."
+    ]
+  },
+  "hoi_chuc_nang": {
+    "mau": ["bạn làm được gì", "bạn có thể làm gì", "giúp tôi", "chức năng của bạn"],
+    "tra_loi": [
+      "Mình trả lời theo luật, nhớ thông tin bạn cho phép lưu và tra cứu dữ liệu đã học.",
+      "Mình có thể trò chuyện, nhận diện từ viết tắt và xử lý một số câu hỏi nối tiếp."
+    ]
+  },
+  "hoi_hoc_phan": {
+    "mau": ["học phần là gì", "hp là gì", "khái niệm học phần"],
+    "tra_loi": [
+      "Học phần là một đơn vị kiến thức trong chương trình đào tạo.",
+      "Bạn có thể hiểu học phần là một đơn vị học tập trong chương trình học."
+    ]
+  },
+  "hoi_ky_tuc_xa": {
+    "mau": ["ký túc xá là gì", "ktx là gì"],
+    "tra_loi": [
+      "Ký túc xá là nơi bố trí chỗ ở cho người học theo quy định của đơn vị quản lý.",
+      "Bạn đang hỏi về ký túc xá. Nếu cần quy định cụ thể, hãy cung cấp tài liệu của trường."
+    ]
+  },
+  "cam_on": {
+    "mau": ["cảm ơn", "cảm ơn bạn", "thank you", "thanks"],
+    "tra_loi": [
+      "Không có gì, mình rất vui khi giúp được bạn!",
+      "Rất sẵn lòng!",
+      "Bạn cứ hỏi thêm khi cần nhé."
+    ]
+  },
+  "tam_biet": {
+    "mau": ["tạm biệt", "bye", "hẹn gặp lại"],
+    "tra_loi": [
+      "Tạm biệt, hẹn gặp lại!",
+      "Chúc bạn một ngày tốt lành!",
+      "Hẹn gặp lại bạn sau nhé!"
+    ]
+  }
+}
