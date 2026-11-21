@@ -5,8 +5,6 @@ import json
 with open("data/luat.json", "r") as f:
     LUAT = json.load(f)
 
-list = ["tính cho tôi","tổng công bao nhiêu", "tính trung bình", "tính diện tích hình tròn", "tính diện tích hình chữ nhật","bằng mấy", "mấy" ]
-
 def nhan_dien(cau_hoi):
     tu_hoi = set(pt_cau(cau_hoi).split())
         
