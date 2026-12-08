@@ -1,61 +1,1391 @@
 {
   "chao": {
-    "mau": ["xin chào", "chào", "chào bot", "hello", "hi"],
+    "mau": [
+      "xin chào",
+      "chào",
+      "chào bạn",
+      "chào bot",
+      "xin chào bạn",
+      "xin chào bot",
+      "hello",
+      "hi",
+      "alo",
+      "chào buổi sáng"
+    ],
     "tra_loi": [
-      "Xin chào {ten}! Mình có thể giúp gì cho bạn?",
-      "Chào {ten}! Hôm nay bạn muốn hỏi điều gì?",
-      "Rất vui được trò chuyện cùng {ten}!"
+      "Chào bạn! Hôm nay mình có thể giúp gì cho bạn?",
+      "Chào bạn! Bạn muốn hỏi gì hay chỉ ghé qua trò chuyện một chút?",
+      "Chào bạn! Cứ bắt đầu bằng câu hỏi đầu tiên nhé.",
+      "Xin chào! Bạn đang học gì, làm gì hay muốn kể chuyện gì hôm nay?",
+      "Mình đây. Bạn cứ nói điều đang thắc mắc nhé.",
+      "Chào bạn! Nếu chưa biết bắt đầu từ đâu, thử gõ «bạn làm được gì» nhé.",
+      "Chào bạn! Muốn xem mình có thể hỗ trợ gì thì gõ «menu» nhé.",
+      "Xin chào! Bạn có một câu hỏi cụ thể hay đang tìm ý tưởng?",
+      "Chào nhé. Hôm nay bạn muốn học thêm điều gì hay thử một câu đố?",
+      "Chào bạn! Bạn cứ gửi phần đang vướng, ngắn gọn vài từ cũng được."
     ],
     "tra_loi_phu_dinh": [
-      "Mình hiểu, bạn đang phủ định lời chào."
+      "Ừ, mình vào thẳng vấn đề nhé. Bạn muốn nói về chuyện gì?",
+      "Được, mình đi thẳng vào câu hỏi nhé.",
+      "Ừ, bạn cứ nói chuyện muốn bắt đầu trước.",
+      "Bạn cứ gửi thẳng điều muốn hỏi nhé.",
+      "Ừ, mình bắt đầu với nội dung bạn quan tâm thôi.",
+      "Được, mình vào thẳng chuyện bạn muốn nói nhé.",
+      "Ừ, vậy mình bắt đầu luôn. Bạn muốn hỏi gì?",
+      "Ừ, bạn cứ gửi câu hỏi luôn nhé.",
+      "Hiểu rồi. Bạn đang quan tâm chuyện gì?",
+      "Mình nghe đây. Bạn muốn bắt đầu với phần nào?",
+      "Được thôi. Bạn có thể vào thẳng phần đang vướng.",
+      "Được. Nếu đã có câu hỏi, bạn gửi luôn nhé.",
+      "Ừ, mình bỏ qua màn chào hỏi và bắt đầu thôi.",
+      "Bạn cứ nói điều đang cần giúp. Mình nghe đây.",
+      "Mình hiểu. Bạn có thể hỏi luôn hoặc gõ «menu» để xem các câu mẫu."
     ],
     "tra_loi_phu_dinh_kep": [
-      "Mình hiểu, bạn không phủ nhận lời chào."
-    ]
-  },
-  "hoi_ten_bot": {
-    "mau": ["bạn tên gì", "tên bạn là gì", "bạn tên là gì"],
-    "tra_loi": [
-      "Mình tên là Python Bot.",
-      "Bạn cứ gọi mình là Python Bot nhé!",
-      "Mình là Python Bot, chatbot đang được xây dựng bằng Python."
-    ]
-  },
-  "hoi_chuc_nang": {
-    "mau": ["bạn làm được gì", "bạn có thể làm gì", "giúp tôi", "chức năng của bạn"],
-    "tra_loi": [
-      "Mình trả lời theo luật, nhớ thông tin bạn cho phép lưu và tra cứu dữ liệu đã học.",
-      "Mình có thể trò chuyện, nhận diện từ viết tắt và xử lý một số câu hỏi nối tiếp."
-    ]
-  },
-  "hoi_hoc_phan": {
-    "mau": ["học phần là gì", "hp là gì", "khái niệm học phần"],
-    "tra_loi": [
-      "Học phần là một đơn vị kiến thức trong chương trình đào tạo.",
-      "Bạn có thể hiểu học phần là một đơn vị học tập trong chương trình học."
-    ]
-  },
-  "hoi_ky_tuc_xa": {
-    "mau": ["ký túc xá là gì", "ktx là gì"],
-    "tra_loi": [
-      "Ký túc xá là nơi bố trí chỗ ở cho người học theo quy định của đơn vị quản lý.",
-      "Bạn đang hỏi về ký túc xá. Nếu cần quy định cụ thể, hãy cung cấp tài liệu của trường."
-    ]
-  },
-  "cam_on": {
-    "mau": ["cảm ơn", "cảm ơn bạn", "thank you", "thanks"],
-    "tra_loi": [
-      "Không có gì, mình rất vui khi giúp được bạn!",
-      "Rất sẵn lòng!",
-      "Bạn cứ hỏi thêm khi cần nhé."
+      "Vậy thì chào bạn nhé! Hôm nay bạn muốn hỏi gì?",
+      "À, vậy là bạn vẫn đang chào. Chào bạn nhé!",
+      "Mình hiểu ý rồi. Xin chào bạn!",
+      "Lời chào nhận được rồi nhé. Chào bạn!",
+      "À, vậy thì xin chào. Bạn muốn hỏi chuyện gì trước?",
+      "À, mình hiểu ý bạn rồi. Chào bạn nhé!",
+      "Vậy thì chào bạn! Hôm nay bạn muốn trò chuyện gì?",
+      "Hiểu ý bạn rồi. Chào bạn, mình nghe đây!",
+      "À, bạn vẫn muốn chào. Xin chào nhé!",
+      "Chào bạn! Giờ mình nói tiếp chuyện bạn đang nghĩ tới nhé.",
+      "Mình đọc được ý chào trong câu đó. Chào bạn!",
+      "À, mình bắt được ý bạn rồi. Xin chào!",
+      "Vậy thì lời chào đã đến nơi rồi nhé. Hôm nay bạn muốn hỏi gì?",
+      "Mình hiểu là bạn vẫn muốn gửi lời chào. Xin chào bạn!",
+      "Mình đáp lời chào nhé. Chào bạn, bạn muốn nói chuyện gì trước?"
+    ],
+    "cau_hoi": [
+      "Đúng rồi, «xin chào» là lời chào. Chào bạn!",
+      "Bạn đang chào mình phải không? Chào bạn nhé!",
+      "Mình nhận ra lời chào rồi. Bạn muốn trò chuyện hay hỏi điều gì?"
     ]
   },
   "tam_biet": {
-    "mau": ["tạm biệt", "bye", "hẹn gặp lại"],
+    "mau": [
+      "tạm biệt",
+      "bye",
+      "quit",
+      "thoát",
+      "hẹn gặp lại",
+      "mình đi đây",
+      "mình phải đi rồi",
+      "nói chuyện sau nhé",
+      "bai"
+    ],
     "tra_loi": [
-      "Tạm biệt, hẹn gặp lại!",
-      "Chúc bạn một ngày tốt lành!",
-      "Hẹn gặp lại bạn sau nhé!"
+      "Hẹn gặp lại bạn nhé!",
+      "Tạm biệt bạn! Khi nào rảnh, mình nói chuyện tiếp nhé.",
+      "Chào bạn nhé. Chúc phần việc còn lại của bạn suôn sẻ!",
+      "Ừ, mình dừng ở đây nhé. Chúc bạn một ngày dễ chịu.",
+      "Bạn cứ đi làm việc của mình nhé. Hẹn gặp lại!",
+      "Tạm biệt bạn. Khi nào muốn hỏi tiếp, cứ quay lại nhé.",
+      "Hẹn gặp lại. Chúc bạn học hoặc làm việc thuận lợi nhé!",
+      "Tạm biệt nhé! Chúc bạn một buổi nghỉ thật dễ chịu.",
+      "Ừ, mình khép lại ở đây nhé. Hẹn bạn lần sau.",
+      "Chào bạn. Cảm ơn bạn đã dành thời gian trò chuyện!"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình nói chuyện tiếp nhé. Bạn muốn bắt đầu với điều gì?",
+      "Ừ, mình vẫn nghe đây. Bạn còn câu nào muốn hỏi không?",
+      "Vậy mình tiếp tục nhé. Bạn có thể kể phần còn dang dở."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu là bạn vẫn muốn chào tạm biệt. Hẹn gặp lại nhé!",
+      "Vậy mình khép lại ở đây nhé. Chúc bạn phần còn lại của ngày thật vui.",
+      "Tạm biệt bạn. Khi nào có chuyện muốn hỏi, cứ quay lại nhé."
+    ],
+    "cau_hoi": [
+      "Bạn muốn kết thúc cuộc trò chuyện phải không? Hẹn gặp lại nhé!",
+      "Nếu bạn đang chào tạm biệt thì mình chào bạn nhé. Chúc bạn một ngày dễ chịu!",
+      "Mình hiểu câu đó là lời tạm biệt. Khi cần, bạn cứ quay lại hỏi nhé."
+    ]
+  },
+  "cam_on": {
+    "mau": [
+      "cảm ơn",
+      "cảm ơn bạn",
+      "cảm ơn nhiều nha",
+      "cám ơn nhé",
+      "thank you",
+      "thanks"
+    ],
+    "tra_loi": [
+      "Không có gì, bạn cứ hỏi tiếp nếu còn vướng nhé.",
+      "Rất vui vì giúp được bạn!",
+      "Có gì đâu. Nếu làm thử rồi vướng ở đâu, bạn cứ hỏi thêm chỗ đó.",
+      "Không có gì. Chúc bạn làm tiếp thuận lợi nhé!",
+      "Mình vui vì câu trả lời có ích cho bạn.",
+      "Ừ, bạn cứ thử áp dụng vào một ví dụ nhỏ xem sao nhé.",
+      "Có gì đâu. Chúc bạn áp dụng được ngay vào việc đang làm!",
+      "Rất sẵn lòng. Nếu gặp một trường hợp khác, bạn có thể hỏi tiếp.",
+      "Không có chi. Bạn thử làm lại một lần theo cách của bạn xem sao nhé.",
+      "Mình vui vì đã góp được một chút. Chúc bạn làm phần còn lại thuận lợi!"
+    ],
+    "tra_loi_phu_dinh": [
+      "Ừ, mình nói tiếp nhé. Bạn còn vướng chỗ nào?",
+      "Bạn cứ nói tiếp về phần đang vướng nhé.",
+      "Ừ, vậy mình quay lại câu hỏi bạn đang làm.",
+      "Ừ, mình tiếp tục với câu hỏi của bạn nhé.",
+      "Hiểu rồi. Bạn muốn nói thêm về phần nào?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình nhận lời cảm ơn nhé! Rất vui vì giúp được bạn.",
+      "À, mình hiểu là bạn vẫn muốn cảm ơn. Rất vui vì giúp được bạn!",
+      "Mình hiểu ý bạn rồi. Bạn cứ hỏi thêm khi cần nhé.",
+      "Mình hiểu ý bạn rồi và vui vì đã giúp được.",
+      "À, vậy mình nhận lời cảm ơn nhé. Chúc bạn làm tiếp thuận lợi!"
+    ],
+    "cau_hoi": [
+      "Bạn đang gửi lời cảm ơn phải không? Không có gì nhé!",
+      "Mình hiểu đó là lời cảm ơn. Rất vui vì giúp được bạn!",
+      "Nếu ý bạn là cảm ơn thì mình nhận lời nhé. Bạn cứ hỏi thêm khi cần."
+    ]
+  },
+  "xin_loi": {
+    "mau": [
+      "xin lỗi",
+      "mình xin lỗi nhé",
+      "xin lỗi vì làm phiền",
+      "cho mình xin lỗi",
+      "mình lỡ lời rồi",
+      "sorry"
+    ],
+    "tra_loi": [
+      "Không sao đâu. Bạn cứ nói tiếp nhé.",
+      "Mình hiểu rồi. Bạn muốn tiếp tục từ đâu?",
+      "Mình hiểu mà. Nếu bạn muốn sửa ý vừa nói thì cứ nói lại theo cách của bạn nhé.",
+      "Không sao. Bạn muốn quay lại câu hỏi lúc nãy hay bắt đầu một câu khác?",
+      "Cảm ơn bạn đã nói rõ. Mình có thể tiếp tục từ phần bạn muốn.",
+      "Bạn hỏi từng chút cũng được. Cứ gửi phần bạn đang nghĩ tới nhé.",
+      "Không sao, bạn có thể bắt đầu lại bằng một câu ngắn.",
+      "Mình hiểu ý bạn. Bạn cứ nói điều muốn làm rõ nhất trước.",
+      "Ừ, mình tiếp tục nhé. Bạn muốn chỉnh phần vừa nói hay hỏi sang chuyện khác?",
+      "Cảm ơn bạn đã nói vậy. Cứ kể tiếp khi bạn sẵn sàng."
+    ],
+    "tra_loi_phu_dinh": [
+      "Mình hiểu. Bạn cứ nói tiếp điều mình muốn làm rõ nhé.",
+      "Ừ, mình tiếp tục câu chuyện thôi. Bạn đang muốn nói gì?",
+      "Bạn có thể nói rõ ý của mình bằng một câu ngắn rồi mình tiếp tục."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn muốn xin lỗi. Không sao đâu, mình nói tiếp nhé.",
+      "Cảm ơn bạn đã nói rõ. Bạn có thể bắt đầu lại từ ý muốn nói.",
+      "Mình nhận lời xin lỗi rồi. Bạn muốn tiếp tục từ chỗ nào?"
+    ],
+    "cau_hoi": [
+      "Bạn đang muốn xin lỗi phải không? Không sao, mình nói tiếp nhé.",
+      "Mình hiểu đây là lời xin lỗi. Bạn cứ tiếp tục từ điều muốn nói.",
+      "Nếu ý bạn là xin lỗi thì mình hiểu rồi. Bạn muốn làm rõ phần nào?"
+    ]
+  },
+  "hoi_ten_bot": {
+    "mau": [
+      "bạn tên gì",
+      "tên bạn là gì",
+      "bạn là ai",
+      "bot tên gì",
+      "mình gọi bạn là gì",
+      "giới thiệu về bạn đi"
+    ],
+    "tra_loi": [
+      "Mình là Python Bot, một chatbot viết bằng Python.",
+      "Bạn cứ gọi mình là Python Bot nhé.",
+      "Tên mình là Python Bot. Gọi mình là Bot cho gọn cũng được.",
+      "Mình là Python Bot. Nếu muốn thử mình, bạn có thể hỏi «bạn làm được gì».",
+      "Python Bot đây. Bạn nhớ tên này là được!",
+      "Bạn đang trò chuyện với Python Bot, một bot chọn câu trả lời từ bộ luật.",
+      "Mình có tên là Python Bot. Bạn có thể nhớ tên theo ngôn ngữ dùng để viết mình.",
+      "Gọi mình là Python Bot nhé. Nếu muốn biết các câu mình nhận ra, gõ «menu».",
+      "Python Bot là tên của mình. Mình dùng các mẫu câu để chọn cách trả lời.",
+      "Mình là Python Bot. Hôm nay bạn muốn thử câu nào với mình?"
+    ],
+    "tra_loi_phu_dinh": [
+      "Ừ, mình bỏ qua phần giới thiệu. Bạn muốn hỏi gì?",
+      "Mình hiểu. Bạn cứ vào thẳng câu hỏi nhé.",
+      "Được, mình chuyển sang chuyện bạn đang quan tâm thôi."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình giới thiệu nhé. Mình tên là Python Bot.",
+      "Bạn đang trò chuyện với Python Bot, một chatbot viết bằng Python.",
+      "Mình hiểu bạn đang hỏi tên. Bạn cứ gọi mình là Python Bot nhé."
+    ],
+    "cau_hoi": [
+      "Bạn hỏi tên của mình phải không? Mình tên là Python Bot.",
+      "Tên mình là Python Bot. Bạn cứ gọi mình là Bot cho gọn nhé.",
+      "Đúng, bạn đang trò chuyện với Python Bot, một chatbot viết bằng Python."
+    ]
+  },
+  "hoi_tham_bot": {
+    "mau": [
+      "bạn khỏe không",
+      "bạn có khỏe không",
+      "dạo này bạn sao rồi",
+      "hôm nay bạn thế nào",
+      "bạn ổn chứ",
+      "how are you"
+    ],
+    "tra_loi": [
+      "Mình vẫn ở đây và sẵn sàng trò chuyện. Còn bạn, hôm nay thế nào?",
+      "Mình đang sẵn sàng trả lời đây. Hôm nay của bạn ra sao?",
+      "Mình sẵn sàng trò chuyện đây. Hôm nay bạn có chuyện gì đáng nhớ không?",
+      "Mình ở đây. Bạn vừa có một ngày nhẹ nhàng hay hơi bận?",
+      "Cảm ơn bạn đã hỏi thăm! Còn bạn, lúc này thấy thế nào?",
+      "Mình sẵn sàng nghe bạn. Hôm nay bạn muốn kể chuyện gì trước?",
+      "Cảm ơn bạn đã hỏi! Hôm nay có chuyện gì khiến bạn mỉm cười không?",
+      "Mình đang sẵn sàng trò chuyện. Bạn vừa muốn nghỉ một chút hay cần gỡ một câu hỏi?",
+      "Mình đây. Còn bạn, điều gì chiếm nhiều thời gian nhất của bạn hôm nay?",
+      "Mình nghe đây. Bạn muốn kể chuyện đang làm bạn vui hay điều đang làm bạn băn khoăn?"
+    ],
+    "tra_loi_phu_dinh": [
+      "Hiểu rồi. Bạn muốn nói chuyện khác hay có câu hỏi cụ thể?",
+      "Ừ, mình bỏ qua phần hỏi thăm nhé. Bạn cứ nói tiếp.",
+      "Bạn muốn bắt đầu bằng chuyện hôm nay hay việc đang làm?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Cảm ơn bạn hỏi thăm! Mình sẵn sàng trò chuyện đây. Còn bạn thế nào?",
+      "Mình ở đây và có thể tiếp tục. Hôm nay bạn có gì muốn kể không?",
+      "Mình vẫn sẵn sàng giúp bạn. Hôm nay bạn muốn nói chuyện gì trước?"
+    ],
+    "cau_hoi": [
+      "Bạn đang hỏi thăm mình à? Mình sẵn sàng trò chuyện đây. Còn bạn thế nào?",
+      "Cảm ơn bạn đã hỏi thăm! Mình đang nghe đây. Hôm nay bạn có gì muốn kể không?",
+      "Mình sẵn sàng giúp bạn. Bạn muốn hỏi gì hay chỉ ghé qua nói chuyện?"
+    ]
+  },
+  "hoi_chuc_nang": {
+    "mau": [
+      "bạn làm được gì",
+      "bạn có thể làm gì",
+      "bot có tính năng gì",
+      "chức năng của bạn",
+      "bot biết làm gì",
+      "dùng bot thế nào"
+    ],
+    "tra_loi": [
+      "Bạn có thể trò chuyện với mình, hỏi cách ôn bài, xin gợi ý khi mất tập trung hoặc thử một câu đố. Thử gõ «mình khó tập trung» nhé.",
+      "Mình chọn câu trả lời theo những mẫu đã học. Bạn có thể thử hỏi «ôn kiểm tra thế nào» hoặc «kể một câu đố».",
+      "Nếu đang học Python, thử gõ «thêm vào file mà không ghi đè». Mình có sẵn ví dụ mở file để ghi nối.",
+      "Mình có câu trả lời cho một số tình huống như bí ý tưởng, cần lập kế hoạch hoặc sắp kiểm tra. Bạn có thể thử «mai mình kiểm tra rồi».",
+      "Mình nhận ra cả «chào bot», «hello» và «xin chào». Nếu muốn thử câu phủ định, gõ «không xin chào» xem mình đáp thế nào.",
+      "Nếu code báo lỗi, thử gõ «code bị lỗi». Mình sẽ chỉ cách đọc thông báo và xác định phần code cần kiểm tra.",
+      "Gõ «menu» để xem toàn bộ câu hỏi mẫu. Bạn có thể chép nguyên một câu trong danh sách để thử ngay.",
+      "Bạn có thể thử «chia việc thành từng bước» để xem cách lên kế hoạch, hoặc gõ «menu» để xem tất cả lựa chọn.",
+      "Mình có thể đưa mẹo ôn bài và phân tích lỗi Python thường gặp. Gõ «danh sách hỗ trợ» để xem câu mẫu cho từng việc.",
+      "Nếu muốn trò chuyện hoặc giải trí, thử «mình chán quá» hay «kể một câu đố». Gõ «menu» nếu bạn muốn xem thêm."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần giới thiệu tính năng. Bạn có thể hỏi thẳng.",
+      "Ừ, bạn cứ nói việc mình đang cần trước nhé.",
+      "Hiểu rồi. Bạn muốn thử một câu hỏi cụ thể không?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình có thể đưa mẹo ôn bài, giải thích Python cơ bản và kể câu đố. Gõ «menu» để xem toàn bộ câu mẫu.",
+      "Vậy mình giới thiệu ngắn nhé. Mình nhận diện câu bằng bộ luật. Bạn thử «code bị lỗi» hoặc «học sao cho nhớ lâu».",
+      "Bạn có thể hỏi về ngày giờ, lập trình cơ bản, PTIT hoặc cách lập kế hoạch. Gõ «menu» để chọn câu muốn thử."
+    ],
+    "cau_hoi": [
+      "Bạn hỏi mình hỗ trợ được gì phải không? Gõ «menu» để xem tất cả câu mẫu.",
+      "Mình có thể đưa mẹo ôn bài, kể câu đố và trả lời một số câu về lập trình. Gõ «menu» để thử.",
+      "Bạn có thể hỏi về Python, PTIT hoặc cách lập kế hoạch. Câu «danh sách hỗ trợ» sẽ mở toàn bộ lựa chọn."
+    ]
+  },
+  "can_giup_do": {
+    "mau": [
+      "giúp tôi",
+      "giúp mình với",
+      "mình cần giúp đỡ",
+      "nhờ bạn giúp một việc",
+      "bạn giúp mình được không",
+      "mình đang bị kẹt"
+    ],
+    "tra_loi": [
+      "Bạn đang muốn làm gì, và vướng ở bước nào? Kể mình nghe bằng một câu cũng được.",
+      "Bạn gửi phần đang vướng nhé. Nếu là bài tập, cho mình xem đề và bước bạn đã thử.",
+      "Bạn cần một gợi ý để tự làm tiếp hay cần hiểu vì sao bước hiện tại chưa đúng?",
+      "Thử điền vào câu này nhé. «Mình muốn làm …, đã thử …, nhưng gặp …».",
+      "Nếu bạn chưa biết bắt đầu ở đâu, hãy nói kết quả cuối cùng bạn muốn có. Mình sẽ hiểu việc bạn đang nhờ rõ hơn.",
+      "Nếu có lỗi, gửi nguyên dòng báo lỗi. Nếu bí cách làm, gửi yêu cầu và phần bạn đã thử.",
+      "Bạn muốn kết quả trông như thế nào? Nếu có một ví dụ về kết quả mong muốn, gửi kèm sẽ dễ hiểu hơn.",
+      "Bạn thử kể theo thứ tự đã làm, thấy gì và muốn điều gì xảy ra. Ba chi tiết đó giúp tìm đúng chỗ vướng.",
+      "Phần nào đang làm bạn mất thời gian nhất? Bạn có thể hỏi đúng phần đó trước rồi tính tiếp.",
+      "Bạn muốn được gợi ý bước kế tiếp hay muốn kiểm tra phần đã làm? Gửi kèm đề hoặc kết quả hiện tại nhé."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, bạn cứ làm theo cách của mình nhé. Khi cần, hãy gửi phần đang vướng.",
+      "Mình hiểu. Nếu chỉ muốn kể về việc đang làm thì bạn cứ kể tiếp.",
+      "Ừ, bạn có thể tự thử trước. Cần xem lại bước nào thì gửi đúng bước đó."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Bạn gửi việc muốn làm, phần đã thử và chỗ đang vướng nhé.",
+      "Vậy mình bắt đầu từ một việc cụ thể. Bạn cần gợi ý cách làm hay cần xem chỗ bị lỗi?",
+      "Bạn có thể mô tả kết quả mình mong muốn bằng một câu. Gửi thêm đề hoặc đoạn liên quan nếu có."
+    ],
+    "cau_hoi": [
+      "Bạn cần mình giúp một việc phải không? Gửi việc muốn làm và phần đang vướng nhé.",
+      "Mình có thể bắt đầu từ chỗ bạn đang kẹt. Bạn đã thử đến bước nào?",
+      "Bạn muốn một gợi ý hay muốn xem tại sao kết quả chưa đúng? Gửi ví dụ ngắn để mình hiểu việc cần làm."
+    ]
+  },
+  "khong_hieu": {
+    "mau": [
+      "mình không hiểu",
+      "tôi không hiểu",
+      "mình vẫn chưa hiểu",
+      "cái này khó hiểu quá",
+      "mình đọc mà chưa hiểu",
+      "mình bị rối ở đoạn này"
+    ],
+    "tra_loi": [
+      "Bạn chỉ cho mình chỗ bắt đầu thấy khó hiểu nhé. Vướng ở nghĩa của một từ hay ở cách chuyển từ bước này sang bước kia?",
+      "Bạn gửi riêng đoạn làm bạn thấy rối nhé. Một câu hoặc một dòng cũng đủ để xác định chỗ cần giải thích.",
+      "Bạn có thể chép lại theo cách bạn đang hiểu. Chỗ khó diễn đạt nhất thường là chỗ nên xem lại.",
+      "Nếu mới đọc lần đầu, thử tìm một ví dụ cụ thể. Bạn gửi ý đang vướng để mình biết bạn muốn minh họa phần nào.",
+      "Bạn chỉ mình đoạn đầu tiên mà bạn không theo kịp nhé. Đó là chỗ mình cần xem trước.",
+      "Bạn đang vướng thuật ngữ, cách làm hay lý do bước đó đúng? Chọn một trong ba cũng được.",
+      "Bạn thử khoanh một chỗ khó nhất. Nếu chỉ có thể chọn một câu để hỏi lại, bạn sẽ chọn câu nào?",
+      "Tìm ví dụ nhỏ nhất có thể rồi thử tự giải thích từng bước. Bạn bị kẹt ở bước nào thì gửi bước đó.",
+      "Nếu bạn hiểu định nghĩa mà chưa biết dùng, gửi một bài mẫu. Nếu đang vướng ngay định nghĩa, gửi đúng từ hoặc câu đó.",
+      "Hãy nói điều bạn đã hiểu đến lúc này. Từ đó sẽ dễ nhận ra phần thông tin còn thiếu."
+    ],
+    "tra_loi_phu_dinh": [
+      "Mình hiểu là bạn đã nắm được phần đó. Bạn muốn hỏi sang ý nào tiếp theo?",
+      "Được, mình bỏ qua phần giải thích lại. Bạn cứ gửi câu tiếp theo.",
+      "Vậy bạn có thể thử một câu tương tự để kiểm tra mình đã nắm phần nào."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu là bạn vẫn còn vướng. Đoạn nào bắt đầu khó hiểu với bạn?",
+      "Bạn gửi một câu hoặc một bước chưa rõ nhé. Mình bắt đầu từ chỗ đó.",
+      "Bạn đang khó hiểu thuật ngữ, cách làm hay vì sao đáp án đúng? Chọn một phần trước cũng được."
+    ],
+    "cau_hoi": [
+      "Bạn đang hỏi về phần chưa hiểu phải không? Gửi đúng câu hoặc bước làm bạn rối nhé.",
+      "Nếu còn vướng, bạn nói thử phần đã hiểu đến đâu. Mình bắt đầu từ chỗ bạn dừng.",
+      "Bạn muốn làm rõ nghĩa một từ, cách làm hay lý do ra đáp án? Chọn một chỗ trước nhé."
+    ]
+  },
+  "giai_thich_lai": {
+    "mau": [
+      "giải thích lại",
+      "giải thích lại giúp mình",
+      "nói dễ hiểu hơn",
+      "diễn đạt theo cách khác",
+      "nói rõ từng bước",
+      "giảng kỹ hơn chỗ này"
+    ],
+    "tra_loi": [
+      "Bạn gửi đúng câu hoặc bước muốn nghe lại nhé. Bạn muốn giải thích bằng lời đơn giản hay xem một ví dụ?",
+      "Bạn muốn làm rõ ý nào trước? Gửi riêng phần đó để mình biết cần bắt đầu từ đâu.",
+      "Bạn gửi câu cần giải thích lại nhé. Có thể bắt đầu bằng cách đổi thuật ngữ khó thành từ quen thuộc.",
+      "Bạn muốn xem lý do của một bước hay muốn xem cả quy trình từ đầu? Gửi phần bạn cần xem lại nhé.",
+      "Bạn có thể nói «mình hiểu đến đây, rồi bị vướng ở đây» và chỉ hai chỗ đó. Như vậy sẽ dễ khoanh đúng phần cần giải thích.",
+      "Nếu đoạn gốc dài, chọn một câu làm bạn thấy rối nhất rồi gửi câu đó trước nhé.",
+      "Bạn gửi nguyên câu cần giải thích. Mình có thể bắt đầu từ nghĩa của từ chính trong câu đó.",
+      "Nếu cách giải có nhiều bước, bạn đánh dấu chỗ chuyển bước đầu tiên khiến bạn bất ngờ rồi gửi mình nhé.",
+      "Bạn muốn nghe phần ý nghĩa, lý do hay cách áp dụng? Gửi đoạn gốc cùng phần bạn ưu tiên.",
+      "Gửi cho mình câu cần diễn đạt lại và cho biết bạn đã biết gì về nó. Có thể bắt đầu từ một ý đã quen."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần giải thích lại. Bạn muốn qua ý nào tiếp theo?",
+      "Mình chuyển tiếp nhé. Bạn muốn hỏi phần kế tiếp nào?",
+      "Được, bạn chỉ cần chỉ ra một bước cụ thể nếu còn vướng về sau.",
+      "Được, mình chuyển sang câu tiếp theo nhé.",
+      "Ừ, bạn có thể hỏi riêng một chi tiết nếu cần."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu là bạn vẫn muốn nghe giải thích. Bạn muốn làm rõ phần nào?",
+      "Mình hiểu là bạn vẫn cần một cách diễn đạt khác. Gửi phần cần nói lại nhé.",
+      "Bạn muốn mình bắt đầu lại từ một bước hay từ cả đoạn?",
+      "Vậy bạn vẫn muốn nghe lại. Gửi đúng câu làm bạn thấy khó nhé.",
+      "Mình hiểu. Bạn muốn mình tách từng bước hay dùng từ dễ hơn?"
+    ],
+    "cau_hoi": [
+      "Bạn muốn mình giải thích lại chỗ đó phải không? Gửi đúng câu hoặc bước cần xem nhé.",
+      "Có thể bắt đầu bằng cách tách đoạn khó thành từng ý. Bạn gửi phần gốc và nói mình cần làm rõ ý nào.",
+      "Bạn muốn nghe bằng lời đơn giản hay xem từng bước? Gửi nội dung cần giải thích trước nhé."
+    ]
+  },
+  "cho_vi_du": {
+    "mau": [
+      "cho mình ví dụ",
+      "lấy một ví dụ",
+      "có ví dụ minh họa không",
+      "minh họa bằng ví dụ",
+      "cho ví dụ cụ thể",
+      "làm thử một trường hợp mẫu"
+    ],
+    "tra_loi": [
+      "Bạn muốn xem ví dụ về ý nào? Gửi tên khái niệm hoặc đoạn đang học là được.",
+      "Bạn thích một ví dụ đời thường hay một bài tập mẫu? Gửi kèm nội dung cần minh họa nhé.",
+      "Một mẫu minh họa dễ theo dõi thường có dữ liệu đầu vào, từng bước làm và kết quả. Bạn muốn áp dụng mẫu đó cho phần nào?",
+      "Bạn gửi công thức hoặc quy tắc cần minh họa nhé. Nếu có số liệu, chọn số nhỏ để dễ tự tính lại.",
+      "Bạn muốn xem một trường hợp dùng đúng hay một lỗi thường gặp? Gửi tên khái niệm để xác định ví dụ.",
+      "Nếu đây là một đoạn Python, gửi tên hàm hoặc dòng code muốn minh họa. Bạn có thể kèm một đầu vào muốn thử.",
+      "Bạn muốn một ví dụ nhìn là hiểu hay một ví dụ có thêm trường hợp dễ nhầm?",
+      "Nếu mục tiêu là tự làm được, hãy thử chọn một ví dụ đã giải rồi đổi một dữ kiện. Bạn đang muốn thử quy tắc nào?",
+      "Bạn gửi tên bài hoặc đoạn cần minh họa nhé. Một tình huống quen như mua đồ, đếm điểm hoặc chia nhóm thường dễ hình dung.",
+      "Bạn muốn xem một ví dụ đã giải từng bước, hay một bài nhỏ để tự thử trước rồi xem đáp án?"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua ví dụ. Bạn muốn hỏi tiếp phần nào?",
+      "Được, bạn có thể hỏi tiếp về cách làm hoặc định nghĩa.",
+      "Ừ, mình đi tiếp phần bạn đang học nhé. Bạn vướng ý nào?",
+      "Được. Bạn muốn chuyển sang phần quy tắc hay phần cách làm?",
+      "Mình hiểu. Bạn cứ hỏi tiếp đúng chỗ đang vướng nhé."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình hiểu là bạn vẫn muốn xem ví dụ. Bạn cần ví dụ về phần nào?",
+      "Mình hiểu bạn vẫn muốn xem một trường hợp cụ thể. Bạn gửi tên phần cần minh họa nhé.",
+      "Bạn muốn lấy ví dụ đời thường hay một bài tập ngắn?",
+      "Vậy mình hiểu là bạn vẫn cần ví dụ. Bạn chọn một ý để minh họa nhé.",
+      "Được. Bạn muốn một ví dụ thật ngắn hay một bài có lời giải?"
+    ],
+    "cau_hoi": [
+      "Bạn hỏi xin ví dụ phải không? Cho mình tên khái niệm cần minh họa nhé.",
+      "Bạn cần ví dụ đời thường hay ví dụ có từng bước giải? Gửi phần muốn xem.",
+      "Có thể dùng một trường hợp thật nhỏ để giải thích. Bạn muốn áp dụng vào bài hoặc đoạn code nào?"
+    ]
+  },
+  "tom_tat": {
+    "mau": [
+      "tóm tắt",
+      "tóm tắt giúp mình",
+      "rút gọn nội dung",
+      "chỉ giữ lại ý chính",
+      "tóm lại đoạn này",
+      "lọc các ý quan trọng"
+    ],
+    "tra_loi": [
+      "Bạn dán đoạn cần rút gọn nhé. Bạn muốn giữ khoảng ba ý chính hay cần một đoạn ngắn?",
+      "Đoạn nào bạn muốn tóm tắt? Nếu để ôn bài, bạn có thể chọn giữ định nghĩa, ý chính và một ví dụ.",
+      "Bạn dán nội dung cần tóm tắt nhé. Với bài thuyết trình, có thể giữ một ý chính và hai chi tiết để nói thêm.",
+      "Nếu đang rút gọn tài liệu ôn bài, hãy giữ ba thứ cần nhớ nhất, rồi chuyển mỗi ý thành một câu tự kiểm tra.",
+      "Bạn muốn tóm cả bài hay chỉ một mục? Nếu có con số, tên riêng hoặc ví dụ cần giữ, đánh dấu giúp mình nhé.",
+      "Cách tóm nhanh là đọc tiêu đề, gạch một ý chính ở mỗi đoạn rồi gộp các ý trùng nhau. Bạn đang làm với đoạn nào?",
+      "Nếu nội dung là một quy trình, giữ thứ tự các bước và điều kiện quan trọng ở mỗi bước. Bạn gửi phần cần rút gọn nhé.",
+      "Với một bài có nhiều ví dụ, thử giữ kết luận chính và ví dụ dễ nhớ nhất. Bạn đang muốn tóm đoạn nào?",
+      "Bạn muốn đọc bản tóm tắt trong 30 giây hay dùng như ghi chú ôn bài? Gửi nội dung và chọn một kiểu nhé.",
+      "Thử tóm mỗi đoạn thành một câu dùng động từ rõ ràng. Sau đó đọc cả bản để xem hai câu nào có thể gộp lại."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình hiểu là bạn muốn giữ phần trình bày đầy đủ.",
+      "Được, bạn có thể giữ đủ phần giải thích và ví dụ gốc.",
+      "Ừ, mình sẽ giữ phần trình bày chi tiết khi xem nội dung bạn gửi.",
+      "Ừ, mình giữ cách trình bày đầy đủ nhé.",
+      "Được. Nếu cần xem tiếp, cứ gửi nguyên đoạn và nói phần bạn muốn xem."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình hiểu là bạn vẫn muốn tóm tắt. Bạn gửi đoạn cần rút gọn nhé.",
+      "Bạn vẫn muốn rút gọn đúng không? Gửi đoạn bạn muốn giữ các ý chính nhé.",
+      "Mình hiểu là bạn cần bản ngắn hơn. Bạn muốn rút cả bài hay một đoạn?",
+      "Vậy mình hiểu là bạn vẫn muốn xem các ý quan trọng nhất. Gửi đoạn cần tóm nhé.",
+      "Bạn vẫn cần bản ngắn hơn. Bạn muốn trình bày thành vài gạch đầu dòng hay một đoạn?"
+    ],
+    "cau_hoi": [
+      "Bạn muốn tóm tắt nội dung phải không? Dán đoạn cần rút gọn và cho mình biết muốn giữ mấy ý.",
+      "Nếu cần bản ngắn, bạn có thể giữ ý chính và một chi tiết minh họa. Bạn đang tóm phần nào?",
+      "Bạn muốn vài gạch đầu dòng hay một đoạn ngắn? Gửi phần gốc để xác định phạm vi nhé."
+    ]
+  },
+  "so_sanh": {
+    "mau": [
+      "so sánh hai cái này",
+      "hai cái này khác nhau thế nào",
+      "có điểm gì giống nhau",
+      "phân biệt hai khái niệm",
+      "cho mình bảng so sánh",
+      "so sánh ưu nhược điểm"
+    ],
+    "tra_loi": [
+      "Bạn muốn so sánh hai thứ nào? Cho mình biết tiêu chí bạn quan tâm, chẳng hạn cách dùng hoặc độ khó.",
+      "Bạn gửi tên hai thứ cần so sánh nhé. Nếu đang phân vân chọn một, hãy nói thêm bạn định dùng vào việc gì.",
+      "Nếu cần chọn một phương án, bạn hãy xếp hai hoặc ba tiêu chí theo thứ tự quan trọng trước. Hai phương án của bạn là gì?",
+      "Bạn có thể lập bảng với các cột «tiêu chí», «phương án A» và «phương án B». Bạn muốn đặt tên gì cho hai phương án?",
+      "Nếu đây là hai khái niệm dễ nhầm, hãy lấy cùng một ví dụ và thử áp dụng cả hai vào đó. Bạn đang học hai khái niệm nào?",
+      "Bạn muốn tìm điểm khác nhau, điểm giống nhau hay quyết định nên dùng cái nào? Cho mình biết hai thứ bạn đang xét nhé.",
+      "Trước tiên chọn một tình huống cụ thể rồi hỏi mỗi lựa chọn xử lý tình huống đó ra sao. Bạn muốn so sánh cặp nào?",
+      "Nếu một lựa chọn mạnh hơn ở một tiêu chí nhưng yếu hơn ở tiêu chí khác, ghi lại sự đánh đổi đó. Điều gì quan trọng nhất với bạn?",
+      "Bạn đang tìm điểm khác ở định nghĩa, cách hoạt động hay kết quả cuối? Hai thứ bạn muốn đặt cạnh nhau là gì?",
+      "Thử viết một ví dụ dùng được cho cả hai, sau đó tìm một ví dụ chỉ dùng được cho một bên. Cách này giúp thấy rõ phần giao nhau."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần so sánh. Bạn muốn xem riêng lựa chọn nào?",
+      "Ừ, mình chuyển sang mục bạn cần tìm hiểu trước nhé.",
+      "Bạn có thể nói rõ đang cần định nghĩa, ví dụ hay cách dùng của một thứ cụ thể."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình so sánh nhé. Bạn cho mình tên hai thứ và điều bạn quan tâm nhất.",
+      "Hãy thử chọn cùng một ví dụ để kiểm tra hai lựa chọn. Bạn đang đặt cặp nào cạnh nhau?",
+      "Nếu cần chọn một phương án, gửi cả hai và tiêu chí của bạn, như dễ dùng hay tiết kiệm thời gian."
+    ],
+    "cau_hoi": [
+      "Bạn muốn biết hai thứ khác nhau thế nào phải không? Gửi tên cả hai và điều bạn quan tâm.",
+      "Nếu cần chọn một phương án, hãy nói bạn định dùng vào việc gì. Cùng một lựa chọn có thể hợp hoặc không tùy mục đích.",
+      "Bạn muốn so sánh đặc điểm, cách dùng hay kết quả? Chọn một tiêu chí trước rồi gửi hai thứ cần xét."
+    ]
+  },
+  "goi_y": {
+    "mau": [
+      "cho mình vài gợi ý",
+      "gợi ý giúp mình",
+      "cho mình vài ý tưởng",
+      "mình đang bí ý tưởng",
+      "có ý tưởng nào không",
+      "gợi ý thêm phương án"
+    ],
+    "tra_loi": [
+      "Bạn đang cần ý tưởng để làm gì? Cho mình biết mục tiêu và một điều bạn muốn ưu tiên.",
+      "Thử bắt đầu bằng câu «Mình muốn làm … cho …». Khi điền được hai chỗ đó, bạn sẽ dễ tìm ý tưởng phù hợp hơn.",
+      "Để tìm ý tưởng nhanh, viết ba phương án gồm một cái dễ làm, một cái mới lạ và một cái kết hợp cả hai. Bạn đang muốn làm gì?",
+      "Nếu bí khi làm nội dung, thử chọn một câu hỏi người xem hay hỏi rồi biến câu trả lời thành video, bài viết hoặc hình minh họa.",
+      "Thử nghĩ từ giới hạn đang có, chẳng hạn làm được trong 30 phút hoặc dùng đúng công cụ bạn đã quen. Giới hạn của bạn là gì?",
+      "Bạn muốn ý tưởng để học, để làm dự án hay để giải trí? Chọn một hướng và nói thêm điều bạn thích nhé.",
+      "Nếu bí ý tưởng, bắt đầu từ điều khiến bạn tò mò rồi viết ba câu hỏi ngắn về nó. Chọn câu bạn thích trả lời nhất.",
+      "Bạn có thể ghép hai ý quen thành một ý mới. Ví dụ, biến mẹo học từ vựng thành một trò đố nhanh.",
+      "Nếu muốn làm một dự án nhỏ, chọn việc bạn đang làm thủ công mỗi ngày và nghĩ xem bước nào có thể tự động hóa.",
+      "Viết ba phiên bản của ý tưởng, mỗi phiên bản dành cho một người xem khác nhau. Người bạn muốn giúp hoặc thu hút là ai?"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình để bạn tự chọn ý tưởng trước. Bạn có thể gửi phương án đã nghĩ ra để xem tiếp.",
+      "Ừ, mình bỏ qua phần gợi ý. Điều gì trong ý tưởng hiện tại bạn muốn làm rõ?",
+      "Bạn cứ theo hướng mình đã chọn nhé. Nếu muốn bàn một chi tiết cụ thể, hãy gửi chi tiết đó."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình gợi ý một cách bắt đầu. Viết một phương án dễ làm và một phương án mới lạ, rồi chọn cái hợp mục tiêu hơn.",
+      "Bạn muốn ý tưởng cho bài học, dự án hay giải trí? Gửi thêm giới hạn thời gian nếu có.",
+      "Thử nghĩ từ một vấn đề bạn gặp thường xuyên. Nếu giải được một phần nhỏ của nó, bạn đã có đề tài để bắt đầu."
+    ],
+    "cau_hoi": [
+      "Bạn muốn mình gợi ý ý tưởng phải không? Gửi mục tiêu và thời gian bạn có nhé.",
+      "Nếu đang bí ý tưởng, thử nghĩ một cách dễ làm và một cách khác lạ. Bạn đang muốn làm việc gì?",
+      "Bạn cần gợi ý cho bài học, dự án hay nội dung giải trí? Nói thêm đối tượng bạn muốn hướng đến nhé."
+    ]
+  },
+  "lap_ke_hoach": {
+    "mau": [
+      "giúp mình lập kế hoạch",
+      "lập kế hoạch cho mình",
+      "chia việc thành từng bước",
+      "mình nên bắt đầu từ đâu",
+      "sắp xếp các việc cần làm",
+      "làm sao chia nhỏ công việc"
+    ],
+    "tra_loi": [
+      "Viết ra kết quả bạn cần đạt và hạn hoàn thành. Sau đó chọn một bước nhỏ có thể làm trong 15 phút. Bạn đang lên kế hoạch cho việc gì?",
+      "Bạn còn bao lâu và có thể dành bao nhiêu thời gian mỗi ngày? Hai thông tin đó giúp bạn chia việc vừa sức hơn.",
+      "Nếu đã có hạn nộp, lập kế hoạch ngược từ ngày đó. Chừa thời gian để kiểm tra, rồi tính ngược xem mỗi phần cần bắt đầu hôm nào.",
+      "Thử chia việc thành ba mục gồm phải xong hôm nay, làm được trong tuần và có thể để sau. Chọn một việc đầu tiên cho hôm nay.",
+      "Đổi mục tiêu rộng như «học Python» thành việc thấy được như «viết và chạy một hàm nhỏ». Bạn muốn hoàn thành việc gì?",
+      "Nếu khối lượng khó đoán, thử làm trước 10 phút để biết một bước mất bao lâu. Dùng kết quả đó để chia thời gian thực tế hơn.",
+      "Bắt đầu bằng việc có thể làm ngay và viết rõ lúc nào việc đó được xem là xong. Ví dụ, «giải xong và kiểm tra hai câu đầu».",
+      "Trước mỗi buổi, chọn một việc bắt buộc và một việc làm thêm nếu còn thời gian. Khi xong việc bắt buộc, mới chuyển sang việc thứ hai.",
+      "Ghi hạn của từng phần lên lịch, rồi chừa một khoảng dự phòng trước ngày nộp để thử lại hoặc sửa lỗi.",
+      "Nếu kế hoạch bị trễ, xem phần nào là điều kiện để các bước khác bắt đầu. Làm phần đó trước rồi xếp lịch lại phần còn lại."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần lập kế hoạch. Bạn muốn bắt tay vào việc gì ngay?",
+      "Ừ, bạn có thể chọn một việc đang gấp rồi làm trước.",
+      "Mình hiểu. Nếu muốn giữ mọi thứ đơn giản, ghi lại một việc cần xong hôm nay là đủ."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình lập kế hoạch nhé. Bạn cần hoàn thành việc gì và vào ngày nào?",
+      "Viết mục tiêu thành một kết quả nhìn thấy được, rồi chọn bước đầu tiên mất khoảng 10 đến 15 phút.",
+      "Bạn thử chia việc theo thứ tự làm, kiểm tra và sửa. Chừa một khoảng dự phòng trước hạn cuối."
+    ],
+    "cau_hoi": [
+      "Bạn muốn lên kế hoạch phải không? Cho mình biết mục tiêu và hạn hoàn thành.",
+      "Nếu cần chia nhỏ việc, thử nêu bước đầu tiên có thể hoàn thành trong 10 phút. Bạn muốn chia việc nào?",
+      "Bạn có thể bắt đầu từ hạn cuối rồi tính ngược thời gian cần cho từng phần. Việc này cần xong khi nào?"
+    ]
+  },
+  "on_tap": {
+    "mau": [
+      "ôn kiểm tra thế nào",
+      "cách ôn bài hiệu quả",
+      "học sao cho nhớ lâu",
+      "mai mình kiểm tra rồi",
+      "sắp thi nên ôn gì",
+      "ôn thi bắt đầu từ đâu"
+    ],
+    "tra_loi": [
+      "Thử đóng vở và tự trả lời ba câu về bài vừa học. Mở vở kiểm tra lại, rồi dành thời gian ôn phần bạn quên hoặc giải sai.",
+      "Nếu sắp kiểm tra, làm thử vài câu đại diện trước để biết mình vướng ở đâu. Chữa từng lỗi rồi làm lại một câu tương tự.",
+      "Chia buổi ôn thành ba lượt. Nhớ lại ý chính, làm vài câu mẫu, rồi chữa câu sai. Ghi một lý do sai bên cạnh mỗi câu.",
+      "Thử giải thích bài bằng lời của bạn như đang giảng cho một người mới. Chỗ nào phải nhìn vở nhiều thì đánh dấu để ôn lại.",
+      "Nếu chỉ còn ít thời gian, ưu tiên dạng bài hay gặp và phần bạn thường mất điểm. Làm một câu đại diện cho mỗi dạng.",
+      "Làm một bộ thẻ nhỏ. Mặt trước ghi câu hỏi, mặt sau ghi đáp án. Đưa thẻ trả lời sai quay lại sớm hơn thẻ đã thuộc.",
+      "Sau khi làm đúng một câu, đổi một dữ kiện và thử lại. Việc này giúp kiểm tra xem bạn hiểu cách làm hay chỉ nhớ lời giải.",
+      "Trước khi học thêm chương mới, dành vài phút nhớ lại chương hôm qua. Phần nào bạn quên thì xem lại ngay.",
+      "Lập một danh sách lỗi hay mắc, rồi đọc danh sách đó trước khi làm đề mới. Sau đề, đánh dấu lỗi nào còn lặp.",
+      "Trộn vài dạng bài trong một lượt ôn và tự nói lý do chọn cách làm cho từng câu. Khi làm đề thật, bạn cũng phải nhận ra dạng từ đầu."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình tạm dừng phần ôn. Bạn muốn chuyển sang việc khác hay nghỉ một chút?",
+      "Ừ, bạn có thể quay lại phần ôn khi cần. Mình nghe câu hỏi tiếp theo đây.",
+      "Mình hiểu. Nếu muốn xem một câu riêng, gửi đúng câu đó là được."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình ôn nhé. Thử tự trả lời ba câu mà chưa nhìn vở, rồi xem lại những câu bị quên.",
+      "Chọn một dạng bài hay sai, làm một câu mẫu và ghi lại lý do nếu sai. Sau đó thử một câu tương tự.",
+      "Nếu thời gian ít, ưu tiên phần hay gặp trong đề và phần bạn yếu nhất. Bạn đang ôn môn gì?"
+    ],
+    "cau_hoi": [
+      "Bạn muốn hỏi cách ôn bài phải không? Thử tự trả lời vài câu trước khi mở lại vở.",
+      "Nếu sắp kiểm tra, làm một câu mẫu cho mỗi dạng và chữa những câu sai trước.",
+      "Bạn đang ôn môn gì? Nếu muốn nhớ lâu, hãy thử nhắc lại kiến thức hôm nay vào ngày mai."
+    ]
+  },
+  "mat_tap_trung": {
+    "mau": [
+      "mình khó tập trung",
+      "mình không tập trung được",
+      "mình hay bị xao nhãng",
+      "học mà cứ mất tập trung",
+      "học hoài không vô",
+      "mình cứ trì hoãn mãi"
+    ],
+    "tra_loi": [
+      "Thử để điện thoại xa tay và đặt hẹn giờ 10 phút. Trong 10 phút đó, chọn đúng một việc như đọc một trang hoặc làm một câu.",
+      "Bắt đầu bằng một việc mất dưới hai phút, như mở vở và viết tên bài. Nếu vẫn khó tập trung, bạn thử xem mình đang mệt, bí bài hay bị thứ gì làm gián đoạn.",
+      "Viết ra một việc cụ thể cho 5 phút tới, chẳng hạn «đọc đoạn đầu và gạch hai ý». Để các việc khác vào danh sách làm sau.",
+      "Nếu mở quá nhiều tab, giữ lại tài liệu cần cho bài hiện tại. Ghi những thứ muốn tra sau ra giấy để khỏi ngắt mạch.",
+      "Nếu đã ngồi lâu, thử đứng lên và nghỉ vài phút. Khi quay lại, bắt đầu bằng một phần nhỏ có điểm kết thúc rõ ràng.",
+      "Khi một ý khác chen vào, ghi nó lại thay vì chuyển việc ngay. Đọc tiếp đến hết đoạn đang làm rồi mới xem lại ghi chú.",
+      "Để sẵn cuốn vở hoặc mở đúng file trước khi bắt đầu. Khi đồ cần dùng đã sẵn sàng, việc quay lại bài sẽ dễ hơn.",
+      "Nếu thông báo làm bạn phân tâm, tắt chúng trong một lượt học ngắn. Hết lượt rồi kiểm tra tin nhắn một lần.",
+      "Thử nói rõ bước tiếp theo bằng một câu, chẳng hạn «bây giờ mình chỉ tìm dữ kiện đề cho». Làm xong bước đó rồi mới nghĩ bước sau.",
+      "Trước khi nghỉ, ghi dòng bạn đang đọc hoặc câu đang làm. Lúc quay lại, bắt đầu ngay từ dấu đó."
+    ],
+    "tra_loi_phu_dinh": [
+      "Mình hiểu. Nếu bạn đang tập trung ổn thì cứ làm tiếp phần hiện tại nhé.",
+      "Được, mình bỏ qua mẹo tập trung. Bạn muốn hỏi gì khác?",
+      "Vậy ta chuyển sang việc bạn đang cần làm. Bạn bắt đầu ở bước nào rồi?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Nếu khó tập trung, thử một lượt 10 phút chỉ làm đúng một việc nhỏ. Hết lượt mới kiểm tra tin nhắn.",
+      "Trước khi bắt đầu, ghi bước tiếp theo ra giấy. Ví dụ «đọc một đoạn và gạch hai ý».",
+      "Bạn thử tìm thứ đang ngắt mạch, như thông báo hoặc nhiều tab. Bỏ một thứ gây xao nhãng trước."
+    ],
+    "cau_hoi": [
+      "Bạn đang hỏi cách tập trung hơn phải không? Thử đặt hẹn giờ 10 phút và chọn đúng một việc nhỏ.",
+      "Nếu dễ xao nhãng, để điện thoại xa tay và chỉ mở tài liệu cần dùng trong lượt làm việc này.",
+      "Bạn bị ngắt mạch vì thông báo, mệt hay chưa biết bước tiếp theo? Thử xử lý một nguyên nhân trước."
+    ]
+  },
+  "cam_thay_chan": {
+    "mau": [
+      "mình chán quá",
+      "chán quá",
+      "mình đang chán",
+      "chẳng biết làm gì",
+      "buồn chán quá",
+      "có gì vui làm không"
+    ],
+    "tra_loi": [
+      "Bạn muốn đổi không khí một chút không? Thử vẽ một đồ vật trước mặt trong một phút hoặc gõ «kể một câu đố».",
+      "Thử nghe một bài nhạc và dọn gọn một góc bàn, hoặc chọn một câu đố để chơi ngay.",
+      "Thử thử thách hai phút nhé. Tìm ba đồ vật cùng màu trong phòng rồi nghĩ một câu chuyện có cả ba.",
+      "Muốn đổi hoạt động nhanh thì mở một bài nhạc quen và phác một hình trong lúc nghe. Hết bài là hết lượt, không cần vẽ đẹp.",
+      "Chọn một ảnh bất kỳ trong máy rồi thử đặt cho nó một cái tên như tên phim. Càng bất ngờ càng vui.",
+      "Nếu muốn chơi ngay, bạn có thể gõ «đố vui đi». Nếu muốn rời màn hình một chút, thử đi lấy nước rồi chọn một việc nhỏ cho 5 phút tới.",
+      "Thử chọn một món đồ gần bạn và tưởng tượng nó có một công dụng hoàn toàn khác. Công dụng nào ngộ nhất thì giữ lại.",
+      "Bạn có thể chụp một góc quen dưới một góc nhìn mới, hoặc chọn một bài nhạc và thử viết tên cho một video hợp với bài đó.",
+      "Thử viết một câu có ba từ bất kỳ. Ví dụ «cửa sổ», «mèo» và «mưa». Càng bất ngờ càng vui.",
+      "Nếu muốn thử thách nhẹ, tìm một việc nhỏ có thể xong trước khi một bài nhạc kết thúc. Xong rồi muốn chơi tiếp thì gõ «đố vui đi»."
+    ],
+    "tra_loi_phu_dinh": [
+      "Ừ, bạn đang muốn làm gì tiếp? Có thể kể việc đang khiến bạn hứng thú.",
+      "Mình hiểu. Bạn muốn trò chuyện về chuyện hôm nay hay hỏi điều gì cụ thể?",
+      "Được, mình bỏ qua phần tìm trò giải trí nhé. Bạn cứ nói điều đang nghĩ tới."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Nếu đang chán, thử tìm ba vật cùng màu rồi nghĩ một câu chuyện có cả ba.",
+      "Bạn có thể gõ «kể một câu đố» để chơi thử, hoặc chọn một bài nhạc và vẽ trong lúc nghe.",
+      "Thử đổi hoạt động trong năm phút. Bạn thích làm gì ngắn, như viết một câu hài hay phác một hình nhỏ?"
+    ],
+    "cau_hoi": [
+      "Bạn đang muốn tìm việc gì vui phải không? Có thể gõ «kể một câu đố» để chơi nhanh.",
+      "Nếu muốn đổi không khí, thử chọn một đồ vật trước mặt và nghĩ ra một công dụng thật bất ngờ cho nó.",
+      "Bạn muốn trò chuyện hay thử một trò ngắn? Có thể bắt đầu bằng một câu đố hoặc một bài nhạc yêu thích."
+    ]
+  },
+  "cam_thay_buon": {
+    "mau": [
+      "mình thấy buồn",
+      "mình buồn quá",
+      "hôm nay mình không vui",
+      "mình đang tụt mood",
+      "mình thấy nản quá",
+      "mình vừa có chuyện buồn"
+    ],
+    "tra_loi": [
+      "Nghe như hôm nay khá khó khăn với bạn. Nếu muốn kể, bạn có thể bắt đầu từ chuyện làm bạn thấy buồn nhất.",
+      "Bạn muốn kể một chút cho nhẹ lòng hay muốn nghĩ xem có thể làm gì tiếp theo? Cứ bắt đầu từ điều bạn thấy dễ nói nhất.",
+      "Bạn không cần kể hết ngay. Có thể bắt đầu bằng một câu về điều vừa xảy ra hoặc cảm giác lúc này.",
+      "Nếu thấy khó nói, bạn thử viết một dòng cho riêng mình về điều bạn cần nhất lúc này. Với bạn, đó là được nghe, được nghỉ hay được giúp?",
+      "Nếu có người bạn tin tưởng, bạn có thể nhắn «Hôm nay mình hơi buồn, cậu nghe mình nói một chút được không?».",
+      "Mình nghe đây. Nếu bạn muốn, hãy kể một điều làm hôm nay khó hơn bình thường.",
+      "Nghe như bạn đang có một lúc khó chịu. Nếu muốn kể, bạn có thể nói hôm nay có gì khác mọi ngày.",
+      "Bạn có thể nghỉ vài phút trước khi nghĩ tiếp. Nếu muốn nói chuyện với ai đó, một câu như «Mình có chuyện muốn kể» cũng đủ để bắt đầu.",
+      "Nếu có nhiều chuyện dồn lại, chọn một chuyện dễ nói nhất trước. Bạn có thể kể nó vừa xảy ra hay đã kéo dài một lúc.",
+      "Cảm ơn bạn đã chia sẻ. Bạn muốn nói về điều vừa xảy ra hay chỉ muốn gọi tên cảm giác của mình lúc này?"
+    ],
+    "tra_loi_phu_dinh": [
+      "Ừ, cảm ơn bạn đã nói rõ. Vậy lúc này bạn đang cảm thấy thế nào?",
+      "Mình hiểu. Bạn có thể kể điều đang xảy ra theo cách của mình.",
+      "Được, bạn muốn trò chuyện tiếp về chuyện gì?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình nghe đây. Nếu muốn kể, bạn có thể bắt đầu từ điều khiến hôm nay khó hơn.",
+      "Bạn muốn có người nghe một chút hay muốn nghĩ xem bước tiếp theo nên làm gì?",
+      "Bạn cứ kể một phần dễ nói trước. Nếu muốn chia sẻ với người bạn tin tưởng, một tin nhắn ngắn cũng là cách bắt đầu."
+    ],
+    "cau_hoi": [
+      "Bạn đang muốn nói về cảm giác buồn phải không? Nếu muốn kể, mình nghe đây.",
+      "Bạn muốn kể điều đã xảy ra hay chỉ muốn có người nghe một chút?",
+      "Nếu bạn đang buồn, có thể bắt đầu bằng một câu về điều bạn cần nhất lúc này."
+    ]
+  },
+  "cam_thay_vui": {
+    "mau": [
+      "mình vui quá",
+      "mình có tin vui",
+      "hôm nay mình rất vui",
+      "mình làm được rồi",
+      "cuối cùng cũng thành công",
+      "mình làm xong rồi"
+    ],
+    "tra_loi": [
+      "Hay quá! Bạn muốn kể mình nghe chuyện gì vừa xảy ra không?",
+      "Chúc mừng bạn! Phần nào trong chuyện đó làm bạn vui nhất?",
+      "Nghe vui quá! Khoảnh khắc nào làm bạn thấy vui nhất?",
+      "Chuyện vui thường rất đáng nhớ. Bạn muốn lưu lại điều gì về hôm nay?",
+      "Vui cùng bạn! Chuyện này đến bất ngờ hay là điều bạn đã mong từ lâu?",
+      "Thích thật! Bạn có muốn kể từ lúc mọi chuyện bắt đầu không?",
+      "Vui quá! Có ai bạn muốn kể tin này đầu tiên không?",
+      "Nghe thích thật. Điều gì làm khoảnh khắc này đặc biệt với bạn?",
+      "Chúc mừng bạn nếu đây là điều bạn đã cố gắng làm. Bước nào khiến bạn hài lòng nhất?",
+      "Bạn có thể ghi lại một chi tiết nhỏ của hôm nay để lần sau đọc lại vẫn nhớ cảm giác này."
+    ],
+    "tra_loi_phu_dinh": [
+      "Mình hiểu. Bạn muốn nói về cảm giác hiện tại một chút không?",
+      "Ừ, bạn có thể kể chuyện đã xảy ra trước rồi nói mình thấy thế nào.",
+      "Được, mình nghe theo cách bạn mô tả. Hôm nay có chuyện gì đáng nhớ?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Nghe vui quá! Điều gì khiến bạn mỉm cười nhất?",
+      "Hay quá, mình vui cùng bạn. Có ai bạn muốn kể tin này đầu tiên không?",
+      "Bạn có thể kể khoảnh khắc đáng nhớ nhất hôm nay. Mình muốn nghe phần làm bạn bất ngờ."
+    ],
+    "cau_hoi": [
+      "Bạn đang muốn kể tin vui phải không? Mình muốn nghe điều làm bạn vui nhất.",
+      "Nếu vừa có chuyện vui, bạn muốn kể từ lúc bắt đầu hay từ khoảnh khắc bất ngờ nhất?",
+      "Bạn muốn chia sẻ điều khiến hôm nay đặc biệt à? Kể một chi tiết nhỏ cũng được."
+    ]
+  },
+  "bao_loi_code": {
+    "mau": [
+      "code bị lỗi",
+      "chương trình báo lỗi",
+      "python báo lỗi",
+      "code không chạy",
+      "vscode chạy không được",
+      "sửa lỗi code giúp mình",
+      "mình gặp lỗi khi chạy code"
+    ],
+    "tra_loi": [
+      "Bạn gửi nguyên thông báo lỗi và đoạn code quanh dòng bị báo nhé. Với Python, đọc dòng cuối của traceback trước để biết tên lỗi.",
+      "Bạn cho mình biết bạn mong chương trình in ra gì và thực tế nó in ra gì. Nếu chương trình dừng, gửi kèm dòng hoặc đoạn code gây lỗi.",
+      "Trong Python, nếu thấy NameError, kiểm tra tên biến có bị gõ sai hoặc được dùng trước khi khai báo không. Nếu lỗi khác, gửi đúng tên lỗi để khoanh vùng.",
+      "Nếu thông báo là SyntaxError, xem dòng được chỉ và dòng ngay trước đó. Dấu ngoặc hoặc dấu nháy thiếu ở dòng trên có thể làm Python báo lỗi ở dòng dưới.",
+      "Nếu code chạy nhưng ra kết quả sai, dùng print() để xem giá trị sau từng bước với một đầu vào nhỏ. Tìm bước đầu tiên mà kết quả lệch khỏi dự kiến.",
+      "Nếu traceback dài, gửi dòng cuối và khung gần nhất có tên file của bạn. Hai chỗ đó cho biết loại lỗi và vị trí code cần xem.",
+      "Nếu gặp TypeError trong Python, thử in type() của các giá trị liên quan. Bạn có thể đang nối số với chuỗi hoặc truyền sai kiểu vào một hàm.",
+      "Với IndexError, xem len() của danh sách và chỉ số đang truy cập. Chỉ số hợp lệ khi đọc từ đầu chạy từ 0 đến len(danh_sach) - 1.",
+      "Nếu thấy FileNotFoundError, kiểm tra tên file và thư mục đang chạy chương trình. In Path.cwd() sau khi import Path từ pathlib để xem thư mục hiện tại.",
+      "Nếu báo lỗi khi đổi dữ liệu bằng int(), hãy in repr() của đầu vào để xem ký tự dễ bị bỏ sót. Ví dụ int('12a') gây ValueError vì chuỗi có chữ."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần tìm lỗi. Bạn muốn hỏi cách làm hay cách đọc đoạn code?",
+      "Nếu chương trình chạy được nhưng ra kết quả khác ý bạn, gửi kết quả thực tế và kết quả mong muốn nhé.",
+      "Ừ, bạn muốn tìm hiểu phần nào của chương trình thay cho việc gỡ lỗi?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Bạn gửi dòng cuối của traceback và đoạn code quanh dòng được báo nhé.",
+      "Nếu chương trình chạy ra kết quả sai, thử một đầu vào nhỏ rồi in biến sau từng bước để tìm chỗ lệch đầu tiên.",
+      "Bạn cho mình biết tên lỗi, dòng xảy ra lỗi và dữ liệu vừa nhập. Ba chi tiết này giúp khoanh nhanh phần cần xem."
+    ],
+    "cau_hoi": [
+      "Bạn đang hỏi về lỗi code phải không? Gửi thông báo lỗi đầy đủ và đoạn quanh dòng được báo nhé.",
+      "Nếu dùng Python, xem dòng cuối của traceback để biết loại lỗi. Bạn thấy tên lỗi gì ở đó?",
+      "Chương trình dừng hẳn hay chạy xong nhưng ra sai? Gửi kết quả hiện tại và kết quả bạn mong đợi."
+    ]
+  },
+  "ghi_tiep_file": {
+    "mau": [
+      "ghi tiếp vào file python",
+      "thêm vào file mà không ghi đè",
+      "ghi thêm dữ liệu vào tệp",
+      "chế độ append python là gì",
+      "ghi vào file không bị mất dữ liệu cũ",
+      "thêm dòng vào file txt"
+    ],
+    "tra_loi": [
+      "Trong Python, mở tệp văn bản bằng open('data.txt', 'a', encoding='utf-8'). Chế độ 'a' ghi tiếp vào cuối tệp và tự tạo tệp nếu chưa có.",
+      "Dùng chế độ 'a' để ghi nối. Python giữ nguyên nội dung cũ. Nếu muốn tạo dòng mới, nhớ xử lý ký tự xuống dòng giữa nội dung cũ và nội dung mới.",
+      "Để thêm một dòng vào tệp văn bản, dùng ví dụ sau. Tệp hiện có nên kết thúc bằng ký tự xuống dòng để hai dòng không bị dính.\n\nwith open('data.txt', 'a', encoding='utf-8') as file:\n    file.write('Xin chào\\n')",
+      "Cùng một file văn bản, chế độ 'a' ghi nối cuối file và chế độ 'w' xóa nội dung cũ khi mở file. Muốn thêm nhật ký hoặc lịch sử trò chuyện, chọn 'a'.",
+      "Nếu muốn vừa đọc vừa thêm, dùng 'a+'. Gọi file.seek(0) trước khi đọc từ đầu. Khi gọi write(), Python vẫn thêm nội dung vào cuối file.",
+      "Nếu dùng file CSV, mở với mode='a', encoding='utf-8' và newline='', rồi gọi csv.writer(file).writerow([...]) để thêm một hàng.",
+      "Nếu chỉ muốn sửa một dòng đã có, hãy đọc nội dung, sửa đúng dòng rồi ghi lại. Chế độ 'a' luôn thêm nội dung vào cuối file.",
+      "Dùng with open(..., 'a', encoding='utf-8') as file để Python tự đóng file khi kết thúc khối lệnh. Mỗi lần chạy, lệnh write() trong khối sẽ thêm nội dung mới.",
+      "Để ghi nhiều dòng, chuẩn bị từng dòng có ký tự xuống dòng ở cuối rồi dùng file.writelines(danh_sach_dong). writelines() ghi các chuỗi liền nhau theo đúng nội dung bạn truyền.",
+      "Nếu file lưu số điện thoại CSV, hãy giữ số dưới dạng chuỗi như '0899'. Dùng writer.writerow(['hello', '0899']) để thêm một hàng và giữ số 0 ở đầu trong file."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua cách ghi nối. Nếu đang muốn chỉnh một dòng có sẵn, hãy đọc, sửa đúng dòng rồi ghi lại.",
+      "Ừ, bạn muốn đọc file, tạo file mới hay sửa dữ liệu cũ?",
+      "Nếu chỉ cần xem dữ liệu mà chưa sửa, hãy mở file ở chế độ đọc 'r'."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Muốn ghi tiếp vào file văn bản, dùng open('data.txt', 'a', encoding='utf-8'). Chế độ 'a' thêm dữ liệu ở cuối.",
+      "Nếu cần vừa đọc vừa ghi nối, dùng 'a+'. Gọi seek(0) để đọc từ đầu file. Lệnh write() vẫn ghi ở cuối.",
+      "Với CSV, mở ở chế độ 'a', đặt newline='' và dùng csv.writer(file).writerow(...) để thêm một hàng."
+    ],
+    "cau_hoi": [
+      "Bạn hỏi cách ghi tiếp vào file phải không? Trong Python, dùng chế độ 'a' để thêm vào cuối file.",
+      "Nếu muốn vừa đọc vừa ghi nối, dùng 'a+'. Hãy gọi seek(0) trước khi đọc từ đầu.",
+      "Nếu muốn thêm một hàng CSV, mở file bằng 'a' với newline='' rồi gọi csv.writer(file).writerow(...)."
+    ]
+  },
+  "choi_do": {
+    "mau": [
+      "kể một câu đố",
+      "cho mình câu đố",
+      "đố vui đi",
+      "chơi đố vui",
+      "đố mình một câu",
+      "ra câu đố đi"
+    ],
+    "tra_loi": [
+      "Câu đố nhé: Cái gì càng lấy đi thì càng lớn? Đáp án nằm sau dòng này.\n\nMột cái hố. Càng lấy đất đi, hố càng lớn.",
+      "Đố bạn: Cái gì có phím cách và phím Enter? Đáp án nằm sau dòng này.\n\nBàn phím!",
+      "Đố bạn, cái gì có cổ nhưng không có đầu?\n\nĐáp án là cái chai. Phần hẹp phía trên gọi là cổ chai.",
+      "Đố bạn, cái gì có kim nhưng không dùng để khâu?\n\nMột đáp án là đồng hồ kim.",
+      "Trong năm có bao nhiêu tháng có ngày 28?\n\nCả 12 tháng. Tháng nào cũng có ít nhất 28 ngày.",
+      "Cái gì đi khắp thế giới mà vẫn nằm ở một góc?\n\nCon tem nằm ở góc phong bì.",
+      "Cái gì có bốn chân nhưng không biết đi, thường đứng cạnh ghế?\n\nMột cái bàn.",
+      "Nếu bạn vượt qua người đang đứng thứ hai trong cuộc đua, bạn đứng thứ mấy?\n\nThứ hai. Bạn vừa lấy vị trí của người đó.",
+      "Cái gì càng lau khô cho bạn thì bản thân càng ướt?\n\nMột chiếc khăn.",
+      "Một gia đình có ba anh em trai. Mỗi người có cùng một em gái. Gia đình có mấy người con?\n\nBốn người con. Ba anh em cùng có một em gái."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua câu đố nhé.",
+      "Ừ, mình trò chuyện tiếp nhé. Bạn đang nghĩ tới chuyện gì?",
+      "Được. Bạn muốn tìm một gợi ý khác hay hỏi chuyện gì đang vướng?",
+      "Được, mình chuyển sang chuyện khác nhé.",
+      "Ừ, nếu cần tìm việc khác để làm, bạn có thể gõ «menu»."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình đố nhé: Cái gì có răng nhưng không cắn? Đáp án là cái lược.",
+      "Vậy thử câu này nhé. Cái gì càng phơi nắng càng nhỏ?\n\nMột viên đá lạnh.",
+      "Mình đố một câu ngắn nhé. Cái gì đầy lỗ mà vẫn giữ được nước?\n\nMiếng bọt biển.",
+      "Đố bạn, cái gì có nhiều chữ mà chẳng biết nói, lại có thể mở từng trang?\n\nMột quyển sách.",
+      "Thử câu này nhé. Cái gì đi lên mỗi năm mà chẳng leo cầu thang?\n\nTuổi của bạn."
+    ],
+    "cau_hoi": [
+      "Bạn muốn thử một câu đố phải không? Cái gì có cổ mà chẳng có đầu?\n\nĐáp án là cái chai.",
+      "Một câu đố nhé. Có bao nhiêu tháng trong năm có ngày 28?\n\nCả 12 tháng.",
+      "Bạn muốn đố vui à? Cái gì lau khô cho bạn thì bản thân lại ướt hơn?\n\nMột chiếc khăn."
+    ]
+  },
+  "danh_sach_ho_tro": {
+    "mau": [
+      "menu",
+      "help",
+      "menu hỗ trợ",
+      "bot hỗ trợ gì",
+      "bạn hỗ trợ gì",
+      "bạn có thể hỗ trợ gì",
+      "danh sách hỗ trợ",
+      "list hỗ trợ",
+      "liệt kê list hỗ trợ",
+      "cho tôi xem danh sách hỗ trợ",
+      "liệt kê các luật",
+      "danh sách các chức năng",
+      "xem danh sách lệnh",
+      "cho mình xem các câu hỏi mẫu",
+      "cho mình xem menu"
+    ],
+    "tra_loi": [
+      "Đây là danh sách hỗ trợ. Bạn có thể gõ nguyên một câu bên dưới để thử.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Bạn muốn hỏi gì? Chọn một câu trong danh sách này nhé.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Mình đã để sẵn một câu mẫu cho mỗi luật. Chọn câu gần với điều bạn muốn hỏi nhất.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Bạn có thể bắt đầu bằng một trong những câu dưới đây.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Muốn thử một chức năng thì gửi câu tương ứng ở danh sách này nhé.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Mình gửi bạn toàn bộ câu mẫu để dễ chọn.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Bạn có thể chép một câu dưới đây vào khung chat và gửi cho mình.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Đây là những câu bạn có thể dùng để thử từng cách hỗ trợ.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Bạn xem danh sách rồi chọn câu hợp với việc đang cần nhé.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Mình hiện danh sách hỗ trợ đây. Gõ một dòng bạn muốn thử.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua danh sách hỗ trợ. Bạn cứ hỏi thẳng điều đang cần.",
+      "Ừ, bạn có thể gõ câu hỏi của mình mà chưa cần mở menu.",
+      "Mình chuyển sang câu bạn muốn hỏi. Nếu đổi ý thì cứ gõ «menu»."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình mở danh sách hỗ trợ nhé.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Đây là các câu mẫu. Bạn chọn một câu để thử ngay.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Mình hiểu là bạn vẫn cần menu. Mình gửi các câu có thể thử dưới đây.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận."
+    ],
+    "cau_hoi": [
+      "Bạn muốn mở danh sách hỗ trợ phải không? Đây là các câu mẫu.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Đúng, mình có menu hỗ trợ. Bạn chọn một câu bên dưới để thử nhé.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận.",
+      "Bạn đang hỏi có thể nói gì với mình à? Thử một trong các câu này.\n\n- chào bot\n- hẹn gặp lại\n- cảm ơn bạn\n- cho mình xin lỗi\n- bạn tên gì\n- hôm nay bạn thế nào\n- bạn làm được gì\n- giúp mình với\n- mình vẫn chưa hiểu\n- nói dễ hiểu hơn\n- cho ví dụ cụ thể\n- chỉ giữ lại ý chính\n- hai cái này khác nhau thế nào\n- mình đang bí ý tưởng\n- chia việc thành từng bước\n- học sao cho nhớ lâu\n- mình khó tập trung\n- mình chán quá\n- hôm nay mình không vui\n- mình có tin vui\n- python báo lỗi\n- thêm vào file mà không ghi đè\n- kể một câu đố\n- python cơ bản\n- json là gì\n- javascript cơ bản\n- học c++ cơ bản\n- thư viện datetime trong python\n- hôm nay ngày mấy\n- hôm qua ngày mấy\n- mai ngày mấy\n- hôm nay thứ mấy\n- hôm qua thứ mấy\n- mai thứ mấy\n- bây giờ là mấy giờ\n- ptit là trường gì\n- ptit có những ngành gì\n- menu\n\nThử các trạng thái của luật chào\n«xin chào» dùng câu trả lời thường.\n«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.\n«không phải không xin chào» dùng câu phủ định kép.\n«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận."
+    ]
+  },
+  "python_co_ban": {
+    "mau": [
+      "python",
+      "python cơ bản",
+      "python là gì",
+      "học python bắt đầu từ đâu",
+      "hướng dẫn python cho người mới",
+      "cho ví dụ python cơ bản",
+      "bài tập python đầu tiên",
+      "mới học lập trình python"
+    ],
+    "tra_loi": [
+      "Python là ngôn ngữ lập trình dùng để viết chatbot, xử lý dữ liệu và tự động hóa. Thử in một lời chào bằng print().\n\nten = 'An'\nprint('Xin chào', ten)",
+      "Nếu mới học Python, đi theo thứ tự biến, if, vòng lặp, hàm, rồi mới đến đọc và ghi file. Thử viết một chương trình nhập tên và dùng print() để chào.",
+      "Python lưu giá trị qua tên biến. Chuỗi có dấu nháy, số thì có thể viết trực tiếp.\n\nmon_hoc = 'Python'\nso_bai = 3\nprint(mon_hoc, so_bai)",
+      "Trong Python, input() trả về chuỗi. Nếu muốn cộng số nguyên, dùng int() để đổi dữ liệu đã nhập thành số.\n\nso = int(input('Nhập một số nguyên: '))\nprint(so + 1)",
+      "Dùng if để chương trình chọn việc cần làm. Khối nằm trong if được thụt vào, thường bằng bốn dấu cách.\n\ndiem = 8\nif diem >= 5:\n    print('Đạt')\nelse:\n    print('Chưa đạt')",
+      "Dùng for khi muốn lặp qua từng phần tử. Bài tập nhỏ là thêm một môn học vào danh sách rồi chạy lại.\n\nmon_hoc = ['Python', 'JavaScript']\nfor mon in mon_hoc:\n    print(mon)",
+      "Một hàm Python có thể nhận dữ liệu và trả kết quả bằng return. Thử đổi số 3 thành số khác để thấy kết quả thay đổi.\n\ndef gap_doi(so):\n    return so * 2\n\nprint(gap_doi(3))",
+      "Dictionary trong Python ghép mỗi khóa với một giá trị. Hãy thử đọc điểm của từng môn bằng items().\n\ndiem = dict(toan=8, tin=9)\nfor mon, gia_tri in diem.items():\n    print(mon, gia_tri)",
+      "Một cách học Python là làm chatbot nhỏ theo luật. Bắt đầu bằng input(), chuẩn hóa chữ với lower(), rồi so sánh với một mẫu và in đáp án.",
+      "Thử một bài Python ngắn. Viết chương trình duyệt qua các số từ 1 đến 10 và chỉ in số chia hết cho 2. Gợi ý dùng range(1, 11) và kiểm tra so % 2 == 0."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua Python cơ bản. Bạn có thể hỏi về JSON, JavaScript, C++ hoặc gõ «menu».",
+      "Ừ, nếu đã biết phần căn bản, bạn gửi một đoạn Python cụ thể đang muốn tìm hiểu nhé.",
+      "Mình hiểu. Bạn muốn chuyển sang bài tập thực hành hay sang nội dung khác?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Vậy mình bắt đầu với Python. Thử đặt một biến và in nó.\n\nten = 'An'\nprint('Chào', ten)",
+      "Bạn có thể học theo thứ tự biến, điều kiện, vòng lặp và hàm. Một bài đầu tiên là nhập tên và in lời chào.",
+      "Thử một vòng lặp ngắn để in các số từ 1 đến 3.\n\nfor so in range(1, 4):\n    print(so)"
+    ],
+    "cau_hoi": [
+      "Bạn hỏi về Python cơ bản phải không? Có thể bắt đầu bằng biến và lệnh print().",
+      "Nếu mới học Python, thử nhập tên bằng input() rồi in lời chào. Sau đó học if và vòng lặp.",
+      "Bạn có thể tập viết một hàm nhận số và trả về số gấp đôi. Đó là cách đơn giản để thử return."
+    ]
+  },
+  "json_co_ban": {
+    "mau": [
+      "json",
+      "json cơ bản",
+      "json là gì",
+      "json dùng để làm gì",
+      "giải thích định dạng json",
+      "cho ví dụ json",
+      "file json hoạt động thế nào",
+      "json trong chatbot"
+    ],
+    "tra_loi": [
+      "JSON là dạng văn bản để lưu và trao đổi dữ liệu. Ví dụ, [\"xin chào\", \"hello\"] là một mảng JSON chứa hai câu mẫu.",
+      "File luat.json lưu dữ liệu của chatbot. Trường mau là danh sách câu người dùng có thể gõ, còn tra_loi là danh sách đáp án bot có thể chọn.",
+      "Trong Python, json.loads() đọc JSON từ một chuỗi. Sau khi đọc, mảng JSON trở thành list.\n\nimport json\nmau = json.loads('[\"xin chào\", \"hello\"]')\nprint(mau[0])",
+      "Để đọc một file JSON trong Python, mở file với UTF-8 và dùng json.load().\n\nimport json\nwith open('luat.json', encoding='utf-8') as file:\n    luat = json.load(file)\nprint(len(luat))",
+      "Để lưu dữ liệu Python vào file JSON, dùng json.dump(). ensure_ascii=False giúp chữ tiếng Việt dễ đọc, còn indent=2 giúp xuống dòng và thụt đầu dòng.\n\nimport json\nwith open('mau_chao.json', 'w', encoding='utf-8') as file:\n    json.dump(['xin chào', 'hello'], file, ensure_ascii=False, indent=2)",
+      "Nhớ cặp hàm theo nơi chứa dữ liệu. json.load() và json.dump() làm việc với file đã mở, còn json.loads() và json.dumps() làm việc với chuỗi JSON.",
+      "JSON dùng dấu nháy kép cho chuỗi và tên khóa. Giá trị true, false và null trong JSON tương ứng với True, False và None sau khi đọc bằng Python.",
+      "Nếu JSONDecodeError xuất hiện, xem số dòng và cột trong thông báo. Hai lỗi thường gặp là dùng nháy đơn cho chuỗi hoặc để dấu phẩy sau phần tử cuối.",
+      "Nếu cần thêm một câu vào danh sách trong JSON, đọc file thành dữ liệu Python, dùng append() trên list rồi ghi lại file. Cách này giữ cấu trúc JSON hợp lệ.",
+      "Thử đổi một list Python thành văn bản JSON bằng dumps(), rồi đổi ngược lại bằng loads().\n\nimport json\ngoc = ['xin chào', 'cảm ơn']\nvan_ban = json.dumps(goc, ensure_ascii=False)\nprint(van_ban)\nprint(json.loads(van_ban) == goc)"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua JSON cơ bản. Bạn muốn hỏi việc đọc file hay xử lý dữ liệu Python?",
+      "Ừ, nếu chỉ đang vướng một lỗi JSON thì gửi tên lỗi và dòng bị báo nhé.",
+      "Mình chuyển sang phần bạn cần. Bạn muốn sửa cấu trúc dữ liệu hay tìm hiểu một định dạng khác?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "JSON là định dạng văn bản để lưu dữ liệu. Ví dụ, [\"xin chào\", \"cảm ơn\"] là một mảng JSON.",
+      "Nếu đọc JSON bằng Python, dùng json.load() cho file đã mở và json.loads() cho chuỗi. Ví dụ json.loads('[1, 2]') trả về một list.",
+      "File luật có danh sách mau và tra_loi. Khi sửa JSON thủ công, dùng nháy kép cho chuỗi và bỏ dấu phẩy ở sau phần tử cuối."
+    ],
+    "cau_hoi": [
+      "Bạn đang hỏi về JSON phải không? JSON là định dạng văn bản để lưu và trao đổi dữ liệu.",
+      "Nếu cần đọc tệp JSON bằng Python, mở tệp rồi dùng json.load(). Với một chuỗi JSON, dùng json.loads().",
+      "Trong luat.json, mỗi mã luật chứa các câu mẫu và danh sách phản hồi. Nhớ dùng nháy kép cho chuỗi JSON."
+    ]
+  },
+  "javascript_co_ban": {
+    "mau": [
+      "js",
+      "javascript",
+      "javascript cơ bản",
+      "js là gì",
+      "javascript là gì",
+      "javascript dùng để làm gì",
+      "học js bắt đầu từ đâu",
+      "cho ví dụ javascript cơ bản"
+    ],
+    "tra_loi": [
+      "JavaScript, viết tắt là JS, giúp trang web phản hồi khi bạn bấm nút, nhập dữ liệu hoặc mở menu. Thử lệnh này trong Console của trình duyệt.\n\nconsole.log('Xin chào!');",
+      "Bắt đầu học JS với biến, điều kiện, vòng lặp và hàm. Khi quen các phần đó, thử dùng JS để đọc nội dung ô nhập liệu hoặc đổi chữ trên trang.",
+      "Dùng let cho biến cần gán giá trị mới và const cho biến giữ nguyên giá trị được gán. Thử cập nhật một biến đếm.\n\nlet luotXem = 0;\nluotXem += 1;\nconsole.log(luotXem);",
+      "Dùng console.log() để xem giá trị khi thử code JavaScript. Ví dụ này in phần tử đầu của mảng vì chỉ số bắt đầu từ 0.\n\nconst monHoc = ['Python', 'JS', 'C++'];\nconsole.log(monHoc[0]);",
+      "Một hàm JavaScript có thể nhận đầu vào và trả kết quả. Đây là ví dụ dùng cú pháp hàm mũi tên.\n\nconst gapDoi = so => so * 2;\nconsole.log(gapDoi(5));",
+      "Trong JavaScript, === kiểm tra bằng nhau mà không tự đổi kiểu. Ở ví dụ này, 5 là số còn '5' là chuỗi.\n\nconsole.log(5 === '5');",
+      "Bạn có thể lọc mảng JavaScript bằng filter(). Ví dụ này giữ lại những điểm từ 5 trở lên.\n\nconst diem = [3, 5, 8];\nconst diemDat = diem.filter(so => so >= 5);\nconsole.log(diemDat);",
+      "Để thử tương tác web, tạo một nút có id='nut' trong HTML, rồi chạy đoạn JS dưới đây sau khi nút đã xuất hiện trên trang.\n\nconst nut = document.querySelector('#nut');\nnut.addEventListener('click', () => console.log('Đã bấm nút'));",
+      "JS chạy được trong trình duyệt và trong Node.js. console.log() dùng được ở cả hai, còn document.querySelector() thường dùng trong trang web để tìm một phần tử HTML.",
+      "Một bài JS nhỏ là tạo mảng các câu chào, chọn một phần tử bằng chỉ số rồi in ra. Sau đó thử đổi chỉ số để lấy một câu chào khác."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua JavaScript cơ bản. Bạn muốn chuyển sang phần HTML, Python hay một câu hỏi khác?",
+      "Nếu đã biết JS cơ bản, bạn có thể gửi dòng code hoặc sự kiện đang vướng.",
+      "Ừ, mình chuyển sang chuyện khác nhé. Bạn đang làm việc gì?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "JavaScript giúp trang web phản hồi thao tác như bấm nút hoặc nhập chữ. Thử console.log('Xin chào!') trong Console.",
+      "Thử dùng let cho biến đếm cần tăng và const cho biến bạn sẽ không gán lại. Sau đó in kết quả bằng console.log().",
+      "Một bài JS nhỏ là tạo mảng có ba tên môn học rồi in phần tử đầu. Nhớ bắt đầu chỉ số ở 0."
+    ],
+    "cau_hoi": [
+      "Bạn hỏi về JavaScript phải không? JS thường dùng để xử lý tương tác trên trang web.",
+      "Nếu mới học JS, thử console.log('Xin chào!') rồi tập khai báo biến bằng let hoặc const.",
+      "Bạn có thể thử làm một nút bấm đổi chữ trên trang. JS dùng sự kiện click để chạy đoạn lệnh khi nút được bấm."
+    ]
+  },
+  "cpp_co_ban": {
+    "mau": [
+      "c++",
+      "cpp",
+      "c cộng cộng",
+      "học c++ cơ bản",
+      "c++ là gì",
+      "cpp là gì",
+      "học c++ bắt đầu từ đâu",
+      "cho ví dụ c++ cơ bản"
+    ],
+    "tra_loi": [
+      "C++ là ngôn ngữ lập trình dùng để viết ứng dụng, game và giải bài toán thuật toán. Trong file đã có #include <iostream>, thử đặt dòng này vào hàm main().\n\nstd::cout << \"Xin chao!\" << '\\n';",
+      "Nếu mới học C++, bắt đầu bằng kiểu dữ liệu, nhập xuất, if, for và hàm. Mỗi phần nên có một bài nhỏ, chẳng hạn nhập hai số nguyên và in tổng.",
+      "Trong C++, bạn thường khai báo kiểu cho biến. Ví dụ, int dùng cho số nguyên và double dùng cho số có phần thập phân.\n\nint soBai = 3;\ndouble diem = 8.5;",
+      "Với #include <iostream>, dùng std::cin để nhập và std::cout để xuất. Đặt các dòng sau trong hàm main() rồi nhập một số nguyên.\n\nint so = 0;\nstd::cin >> so;\nstd::cout << so * 2 << '\\n';",
+      "Điều kiện trong C++ viết trong ngoặc tròn. Đặt đoạn sau trong main() của file có #include <iostream> để thử kiểm tra số chẵn.\n\nint so = 8;\nif (so % 2 == 0) std::cout << \"So chan\\n\";",
+      "Vòng for trong C++ có phần khởi tạo, điều kiện và bước cập nhật. Thử đặt dòng này trong main() với #include <iostream> để in từ 1 đến 5.\n\nfor (int i = 1; i <= 5; ++i) std::cout << i << '\\n';",
+      "Trong C++, phép chia hai số nguyên bỏ phần thập phân. Đổi một vế thành double nếu muốn tính 2.5 trong ví dụ này.\n\nint chiaNguyen = 5 / 2;\ndouble chiaThuc = 5.0 / 2;",
+      "Tên file C++ thường có đuôi .cpp. Nếu máy đã cài g++, lệnh g++ main.cpp -o main biên dịch file main.cpp. Trên macOS hoặc Linux, chạy chương trình bằng ./main.",
+      "Trong C++, dùng std::string để lưu văn bản và thêm #include <string> ở đầu file. Đặt dòng khai báo này vào main().\n\nstd::string ten = \"An\";",
+      "Bài tập C++ nhỏ là nhập hai số nguyên và in số lớn hơn. Đọc hai số bằng std::cin rồi dùng if để chọn số cần in."
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua C++ cơ bản. Nếu đang vướng một bài, bạn gửi đề và phần đã thử nhé.",
+      "Ừ, bạn có thể chuyển sang Python hoặc JavaScript bằng câu mẫu trong «menu».",
+      "Mình hiểu. Bạn muốn xem một lỗi biên dịch cụ thể hay chuyển chủ đề?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Với C++, thử khai báo hai biến int, tính tổng, rồi in bằng std::cout trong hàm main() có #include <iostream>.",
+      "Nếu mới học C++, bắt đầu với int, double, std::cin, std::cout, rồi thử điều kiện if và vòng lặp for.",
+      "Thử bài ngắn. Nhập một số nguyên bằng std::cin và kiểm tra so % 2 == 0 để biết số đó có chẵn không."
+    ],
+    "cau_hoi": [
+      "Bạn hỏi C++ cơ bản phải không? Hãy thử khai báo một biến int rồi in bằng std::cout.",
+      "C++ có std::cin để nhập và std::cout để xuất. Bạn có thể tập bằng bài nhập hai số rồi in tổng.",
+      "Nếu mới học C++, bắt đầu với kiểu dữ liệu và điều kiện if trước khi thử vòng lặp for."
+    ]
+  },
+  "datetime_co_ban": {
+    "mau": [
+      "datetime",
+      "datetime python",
+      "datetime là gì",
+      "thư viện datetime",
+      "thư viện datetime trong python",
+      "cách dùng datetime python",
+      "cho ví dụ datetime",
+      "học datetime cơ bản"
+    ],
+    "tra_loi": [
+      "datetime là thư viện có sẵn trong Python để xử lý ngày giờ. date.today() cho ngày hiện tại theo máy đang chạy chương trình.\n\nfrom datetime import date\nhom_nay = date.today()\nprint(hom_nay)",
+      "Dùng datetime.now() khi bạn cần cả ngày và giờ địa phương của máy.\n\nfrom datetime import datetime\nbay_gio = datetime.now()\nprint(bay_gio)",
+      "Tên thư viện viết là datetime. Với from datetime import datetime, tên thứ nhất là thư viện và tên sau import là lớp dùng để tạo hoặc đọc ngày giờ.",
+      "Dùng strftime() để chuyển ngày giờ thành chuỗi theo định dạng bạn muốn. Ví dụ này in ngày theo thứ tự ngày/tháng/năm.\n\nfrom datetime import date\nprint(date.today().strftime('%d/%m/%Y'))",
+      "Dùng strptime() để chuyển một chuỗi thành ngày giờ. Mẫu định dạng cần đúng thứ tự dữ liệu trong chuỗi.\n\nfrom datetime import datetime\nngay = datetime.strptime('15/08/2025', '%d/%m/%Y').date()\nprint(ngay)",
+      "timedelta biểu diễn một khoảng thời gian. Cộng thêm 7 ngày vào ngày hôm nay để tìm cùng thứ của tuần sau.\n\nfrom datetime import date, timedelta\ntuan_sau = date.today() + timedelta(days=7)\nprint(tuan_sau)",
+      "Trừ hai đối tượng date cho ra một timedelta. Thuộc tính days cho biết khoảng cách theo ngày trong ví dụ này.\n\nfrom datetime import date\nbat_dau = date(2025, 8, 15)\nket_thuc = date(2025, 8, 22)\nprint((ket_thuc - bat_dau).days)",
+      "Để lấy ngày giờ UTC, truyền timezone.utc vào datetime.now(). Ví dụ này trả về thời gian kèm thông tin múi giờ.\n\nfrom datetime import datetime, timezone\nprint(datetime.now(timezone.utc))",
+      "Bạn có thể lấy năm, tháng hoặc ngày riêng bằng các thuộc tính year, month và day.\n\nfrom datetime import date\nhom_nay = date.today()\nprint(hom_nay.year, hom_nay.month, hom_nay.day)",
+      "Để tính tuổi theo số năm tròn, lấy năm hiện tại trừ năm sinh, rồi trừ thêm 1 nếu chưa đến ngày sinh nhật trong năm.\n\nfrom datetime import date\nsinh = date(2010, 8, 15)\nhom_nay = date.today()\ntuoi = hom_nay.year - sinh.year\nif (hom_nay.month, hom_nay.day) < (sinh.month, sinh.day):\n    tuoi -= 1\nprint(tuoi)"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần học datetime. Nếu chỉ cần xem đồng hồ, thử hỏi «bây giờ là mấy giờ».",
+      "Ừ, bạn có thể hỏi cách xử lý một dữ liệu cụ thể hoặc chuyển sang Python cơ bản.",
+      "Bạn muốn tra ngày, tra thứ hay nói về việc khác? Cứ gửi câu hỏi ngắn nhé."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "datetime là thư viện có sẵn trong Python. Thử from datetime import date rồi gọi date.today() để lấy ngày trên máy.",
+      "Bạn có thể lấy cả ngày và giờ bằng datetime.now(), sau khi dùng from datetime import datetime.",
+      "Dùng timedelta(days=7) để tạo khoảng thời gian bảy ngày. Cộng nó với date.today() để lấy ngày cùng thứ của tuần sau."
+    ],
+    "cau_hoi": [
+      "Bạn hỏi về datetime trong Python phải không? Thư viện này xử lý ngày, giờ và khoảng thời gian.",
+      "Nếu cần ngày hiện tại, dùng from datetime import date rồi gọi date.today().",
+      "Nếu cần ngày và giờ hiện tại, dùng from datetime import datetime rồi gọi datetime.now()."
+    ]
+  },
+  "ngay_hom_nay": {
+    "mau": [
+      "hôm nay ngày mấy",
+      "hôm nay là ngày mấy",
+      "hôm nay là ngày bao nhiêu",
+      "hôm nay là ngày nào",
+      "ngày hôm nay",
+      "ngày tháng hôm nay",
+      "hôm nay là mấy tây",
+      "xem ngày hôm nay",
+      "bữa nay ngày mấy",
+      "hôm nay ngày mấy tháng mấy"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần xem ngày hôm nay.",
+      "Ừ, mình chuyển sang câu khác nhé. Bạn muốn hỏi gì sau phần ngày hôm nay?",
+      "Bạn có thể gửi câu khác nếu đang muốn xem thông tin ngoài ngày hôm nay."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn vẫn muốn xem ngày hôm nay.",
+      "À, vậy là bạn vẫn đang hỏi ngày hôm nay.",
+      "Mình gửi bạn thông tin ngày hôm nay nhé."
+    ]
+  },
+  "ngay_hom_qua": {
+    "mau": [
+      "hôm qua ngày mấy",
+      "hôm qua là ngày mấy",
+      "hôm qua là ngày bao nhiêu",
+      "hôm qua là ngày nào",
+      "ngày hôm qua",
+      "ngày tháng hôm qua",
+      "hôm qua là mấy tây",
+      "xem ngày hôm qua",
+      "bữa qua ngày mấy",
+      "hôm qua ngày mấy tháng mấy"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần xem ngày hôm qua.",
+      "Ừ, mình chuyển sang câu khác nhé. Bạn muốn hỏi gì sau phần ngày hôm qua?",
+      "Bạn có thể gửi câu khác nếu đang muốn xem thông tin ngoài ngày hôm qua."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn vẫn muốn xem ngày hôm qua.",
+      "À, vậy là bạn vẫn đang hỏi ngày hôm qua.",
+      "Mình gửi bạn thông tin ngày hôm qua nhé."
+    ]
+  },
+  "ngay_mai": {
+    "mau": [
+      "mai ngày mấy",
+      "mai là ngày mấy",
+      "ngày mai là ngày bao nhiêu",
+      "mai là ngày nào",
+      "ngày mai",
+      "ngày tháng ngày mai",
+      "mai là mấy tây",
+      "xem ngày mai",
+      "ngày mai ngày mấy tháng mấy"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần xem ngày mai.",
+      "Ừ, mình chuyển sang câu khác nhé. Bạn muốn hỏi gì sau phần ngày mai?",
+      "Bạn có thể gửi câu khác nếu đang muốn xem thông tin ngoài ngày mai."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn vẫn muốn xem ngày mai.",
+      "À, vậy là bạn vẫn đang hỏi ngày mai.",
+      "Mình gửi bạn thông tin ngày mai nhé."
+    ]
+  },
+  "thu_hom_nay": {
+    "mau": [
+      "hôm nay thứ mấy",
+      "hôm nay là thứ mấy",
+      "hôm nay là thứ gì",
+      "hôm nay là thứ nào",
+      "thứ hôm nay",
+      "xem thứ hôm nay",
+      "bữa nay thứ mấy",
+      "hôm nay là ngày thứ mấy trong tuần"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần xem thứ của hôm nay.",
+      "Ừ, mình chuyển sang câu khác nhé. Bạn muốn hỏi gì sau phần thứ của hôm nay?",
+      "Bạn có thể gửi câu khác nếu đang muốn xem thông tin ngoài thứ của hôm nay."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn vẫn muốn xem thứ của hôm nay.",
+      "À, vậy là bạn vẫn đang hỏi thứ của hôm nay.",
+      "Mình gửi bạn thông tin thứ của hôm nay nhé."
+    ]
+  },
+  "thu_hom_qua": {
+    "mau": [
+      "hôm qua thứ mấy",
+      "hôm qua là thứ mấy",
+      "hôm qua là thứ gì",
+      "hôm qua là thứ nào",
+      "thứ hôm qua",
+      "xem thứ hôm qua",
+      "bữa qua thứ mấy",
+      "hôm qua là ngày thứ mấy trong tuần"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần xem thứ của hôm qua.",
+      "Ừ, mình chuyển sang câu khác nhé. Bạn muốn hỏi gì sau phần thứ của hôm qua?",
+      "Bạn có thể gửi câu khác nếu đang muốn xem thông tin ngoài thứ của hôm qua."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn vẫn muốn xem thứ của hôm qua.",
+      "À, vậy là bạn vẫn đang hỏi thứ của hôm qua.",
+      "Mình gửi bạn thông tin thứ của hôm qua nhé."
+    ]
+  },
+  "thu_mai": {
+    "mau": [
+      "mai thứ mấy",
+      "mai là thứ mấy",
+      "ngày mai thứ mấy",
+      "ngày mai là thứ mấy",
+      "mai là thứ gì",
+      "thứ của ngày mai",
+      "xem thứ của ngày mai",
+      "mai là ngày thứ mấy trong tuần"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần xem thứ của ngày mai.",
+      "Ừ, mình chuyển sang câu khác nhé. Bạn muốn hỏi gì sau phần thứ của ngày mai?",
+      "Bạn có thể gửi câu khác nếu đang muốn xem thông tin ngoài thứ của ngày mai."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn vẫn muốn xem thứ của ngày mai.",
+      "À, vậy là bạn vẫn đang hỏi thứ của ngày mai.",
+      "Mình gửi bạn thông tin thứ của ngày mai nhé."
+    ]
+  },
+  "thoi_gian": {
+    "mau": [
+      "bây giờ là mấy giờ",
+      "bây giờ mấy giờ",
+      "mấy giờ rồi",
+      "mấy giờ",
+      "giờ hiện tại",
+      "cho mình biết giờ hiện tại",
+      "xem giờ",
+      "thời gian hiện tại",
+      "bây giờ bao nhiêu giờ",
+      "giờ là mấy giờ rồi"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần xem giờ hiện tại.",
+      "Ừ, mình chuyển sang câu khác nhé. Bạn muốn hỏi gì sau phần giờ hiện tại?",
+      "Bạn có thể gửi câu khác nếu đang muốn xem thông tin ngoài giờ hiện tại."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Mình hiểu bạn vẫn muốn xem giờ hiện tại.",
+      "À, vậy là bạn vẫn đang hỏi mấy giờ rồi.",
+      "Mình gửi bạn giờ hiện tại nhé."
+    ]
+  },
+  "gioi_thieu_ptit": {
+    "mau": [
+      "ptit",
+      "ptit là gì",
+      "ptit là trường gì",
+      "giới thiệu về ptit",
+      "giới thiệu trường ptit",
+      "thông tin chung về ptit",
+      "cho mình biết về trường ptit",
+      "tìm hiểu về học viện bưu chính viễn thông",
+      "học viện công nghệ bưu chính viễn thông",
+      "học viện bưu chính viễn thông là trường gì",
+      "trường bưu chính viễn thông"
+    ],
+    "tra_loi": [
+      "PTIT là tên viết tắt của Học viện Công nghệ Bưu chính Viễn thông. Đây là một cơ sở giáo dục đại học công lập có cơ sở đào tạo tại Hà Nội và TP. Hồ Chí Minh.\n\nhttps://ptit.edu.vn",
+      "Học viện Công nghệ Bưu chính Viễn thông, hay PTIT, được thành lập ngày 11/07/1997. Học viện có lịch sử gắn với đào tạo và nghiên cứu trong lĩnh vực bưu chính, viễn thông.\n\nhttps://ptit.edu.vn/gioi-thieu/tong-quan-hoc-vien/lich-su-truyen-thong/",
+      "PTIT là Học viện Công nghệ Bưu chính Viễn thông. Nếu đang tìm hiểu để chọn trường, bạn có thể bắt đầu bằng việc xem cơ sở phía Bắc ở Hà Nội và cơ sở phía Nam ở TP. Hồ Chí Minh.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "Bạn có thể nhớ PTIT qua ba thông tin. Tên đầy đủ là Học viện Công nghệ Bưu chính Viễn thông, học viện là cơ sở công lập và được thành lập năm 1997.\n\nhttps://tuyensinh.ptit.edu.vn/gioi-thieu/tong-quan-hoc-vien/",
+      "PTIT là Học viện Công nghệ Bưu chính Viễn thông. Một tiền thân của học viện là Trường Đại học Bưu điện – Vô tuyến điện, ra đời năm 1953. Học viện hiện nay được thành lập năm 1997.\n\nhttps://ptit.edu.vn/gioi-thieu/tong-quan-hoc-vien/lich-su-truyen-thong/",
+      "Ở Học viện Công nghệ Bưu chính Viễn thông, bên cạnh các hướng về điện tử và viễn thông, bạn có thể tìm hiểu Công nghệ thông tin, An toàn thông tin và các ngành đa phương tiện. Gõ «PTIT có những ngành gì» để xem thêm.",
+      "PTIT là Học viện Công nghệ Bưu chính Viễn thông. Trong thông tin tuyển sinh chính quy năm 2026, mã BVH chỉ cơ sở đào tạo phía Bắc và mã BVS chỉ cơ sở đào tạo phía Nam.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "Học viện Công nghệ Bưu chính Viễn thông có cả hoạt động đào tạo và nghiên cứu. Nếu bạn muốn biết trường dạy những gì, thử xem danh sách chương trình đào tạo, rồi mở chương trình của ngành bạn tò mò nhất.\n\nhttps://daotao.ptit.edu.vn",
+      "Nếu muốn tự tìm hiểu PTIT, hãy bắt đầu ở trang chính của Học viện Công nghệ Bưu chính Viễn thông. Khi cần thông tin chọn ngành và cơ sở đăng ký, chuyển sang cổng tuyển sinh.\n\nhttps://ptit.edu.vn\nhttps://tuyensinh.ptit.edu.vn",
+      "PTIT là Học viện Công nghệ Bưu chính Viễn thông, một cơ sở đại học công lập. Bạn có thể đọc lịch sử trường để hiểu tên gọi, rồi chuyển sang danh sách ngành nếu muốn xem mình hợp hướng kỹ thuật, truyền thông hay kinh doanh hơn.\n\nhttps://ptit.edu.vn"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua phần giới thiệu PTIT. Bạn đang muốn xem ngành học, địa điểm hay chuyện khác?",
+      "Ừ, nếu chỉ muốn tra ngành, bạn có thể hỏi «PTIT có những ngành gì».",
+      "Mình hiểu. Bạn muốn chuyển sang thông tin khác hay tiếp tục với câu hỏi mới?"
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "PTIT là Học viện Công nghệ Bưu chính Viễn thông. Bạn có thể xem phần giới thiệu tại https://ptit.edu.vn",
+      "Mình hiểu là bạn vẫn muốn tìm hiểu PTIT. Học viện có cơ sở đào tạo ở Hà Nội và TP. Hồ Chí Minh.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "PTIT là tên gọi ngắn của Học viện Công nghệ Bưu chính Viễn thông. Nếu muốn xem các lựa chọn đào tạo, hỏi tiếp «PTIT có những ngành gì»."
+    ],
+    "cau_hoi": [
+      "Bạn hỏi PTIT là trường gì phải không? Đó là Học viện Công nghệ Bưu chính Viễn thông.\n\nhttps://ptit.edu.vn",
+      "PTIT là Học viện Công nghệ Bưu chính Viễn thông, có cơ sở đào tạo ở Hà Nội và TP. Hồ Chí Minh.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "Nếu bạn muốn xem tổng quan PTIT, trang chính thức của học viện là https://ptit.edu.vn"
+    ]
+  },
+  "nganh_hoc_ptit": {
+    "mau": [
+      "ptit có những ngành gì",
+      "ptit có ngành gì",
+      "ptit đào tạo ngành gì",
+      "các ngành học ở ptit",
+      "danh sách ngành ptit",
+      "ngành đào tạo của học viện bưu chính viễn thông",
+      "học viện công nghệ bưu chính viễn thông có ngành nào",
+      "tìm hiểu ngành học ptit",
+      "ptit học ngành gì",
+      "chương trình đào tạo ptit",
+      "học gì ở ptit"
+    ],
+    "tra_loi": [
+      "Một số ngành của PTIT gồm Công nghệ thông tin, An toàn thông tin, Kỹ thuật Điện tử viễn thông, Truyền thông đa phương tiện và Marketing. Xem cổng tuyển sinh để biết ngành nào mở ở cơ sở bạn quan tâm.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "Nếu bạn thích lập trình, hãy xem Công nghệ thông tin và Khoa học máy tính. Nếu tò mò về cách bảo vệ dữ liệu và hệ thống, thêm An toàn thông tin vào danh sách so sánh.\n\nhttps://daotao.ptit.edu.vn",
+      "Ở PTIT, bạn có thể tìm hiểu Truyền thông đa phương tiện nếu thích sản xuất nội dung. Nếu quan tâm đến công nghệ đứng sau sản phẩm số, xem thêm Công nghệ đa phương tiện để so sánh hai chương trình.\n\nhttps://daotao.ptit.edu.vn",
+      "Với hướng kỹ thuật, PTIT có các lựa chọn như Kỹ thuật Điện tử viễn thông, Công nghệ Internet vạn vật và Kỹ thuật Điều khiển và tự động hóa. Hãy mở khung chương trình để xem môn nào hợp với sở thích của bạn.\n\nhttps://daotao.ptit.edu.vn",
+      "Nếu bạn muốn tìm ngành ngoài nhóm lập trình, có thể xem Marketing, Quản trị kinh doanh và Kế toán tại PTIT. Đây là ba hướng đáng đặt cạnh nhau nếu bạn đang quan tâm đến kinh doanh và truyền thông.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "Bạn thích game và đồ họa? PTIT có chương trình Thiết kế và phát triển game trong ngành Công nghệ đa phương tiện. Khi tìm thông tin, hãy chú ý tên chương trình và tên ngành để tra đúng.\n\nhttps://daotao.ptit.edu.vn",
+      "Nếu thích làm việc với dữ liệu, bạn có thể đặt Khoa học máy tính theo định hướng Khoa học dữ liệu cạnh Trí tuệ nhân tạo. Xem các học phần của từng chương trình để biết phần nào thiên về nội dung bạn muốn học.\n\nhttps://daotao.ptit.edu.vn",
+      "PTIT đào tạo cả các ngành công nghệ lẫn kinh tế và truyền thông. Một vài ví dụ là An toàn thông tin, Công nghệ tài chính, Báo chí và Truyền thông đa phương tiện.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "Nếu chưa biết chọn hướng nào, thử so sánh ba lựa chọn ở PTIT gồm Công nghệ thông tin nếu thích viết code, Kỹ thuật Điện tử viễn thông nếu thích thiết bị và mạng truyền thông, hoặc Truyền thông đa phương tiện nếu thích làm nội dung.",
+      "Khi xem ngành ở PTIT, chọn cơ sở trước rồi tra danh sách ngành của năm bạn định đăng ký. Sau đó mở khung chương trình của hai hoặc ba ngành như Công nghệ thông tin, Truyền thông đa phương tiện và Marketing để đối chiếu.\n\nhttps://tuyensinh.ptit.edu.vn"
+    ],
+    "tra_loi_phu_dinh": [
+      "Được, mình bỏ qua danh sách ngành. Bạn muốn hỏi về học viện hay về một ngành cụ thể?",
+      "Ừ, nếu muốn xem tổng quan trường trước, thử hỏi «PTIT là trường gì».",
+      "Mình hiểu. Bạn có thể chuyển sang câu hỏi về chương trình học hoặc sở thích của mình."
+    ],
+    "tra_loi_phu_dinh_kep": [
+      "Một số lựa chọn ở PTIT là Công nghệ thông tin, An toàn thông tin và Truyền thông đa phương tiện. Xem ngành theo cơ sở bạn quan tâm tại https://tuyensinh.ptit.edu.vn",
+      "Nếu thích lập trình, thử tìm hiểu Công nghệ thông tin. Nếu thích làm nội dung, xem thêm Truyền thông đa phương tiện để so sánh.\n\nhttps://daotao.ptit.edu.vn",
+      "PTIT có các hướng kỹ thuật, công nghệ, kinh tế và truyền thông. Xem chương trình từng ngành tại https://daotao.ptit.edu.vn"
+    ],
+    "cau_hoi": [
+      "Bạn hỏi các ngành ở PTIT phải không? Một số ví dụ là Công nghệ thông tin, An toàn thông tin và Truyền thông đa phương tiện.\n\nhttps://tuyensinh.ptit.edu.vn",
+      "Nếu bạn thích công nghệ, thử xem Công nghệ thông tin hoặc Kỹ thuật Điện tử viễn thông. Nếu thích truyền thông, xem Truyền thông đa phương tiện.\n\nhttps://daotao.ptit.edu.vn",
+      "Để tra ngành ở PTIT, hãy chọn cơ sở và năm bạn muốn tìm hiểu, rồi xem danh sách ngành trên cổng tuyển sinh.\n\nhttps://tuyensinh.ptit.edu.vn"
     ]
   }
 }
