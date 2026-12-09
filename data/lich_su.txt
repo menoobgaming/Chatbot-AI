@@ -1,0 +1,101 @@
+08/12/2026 08:32:19 - Bot: Chào bạn! Cứ bắt đầu bằng câu hỏi đầu tiên nhé. - User: chào
+08/12/2026 17:29:54 - Bot: Mình chưa hiểu ý của bạn. Bạn có thể gõ «menu» để xem mình hỗ trợ gì nhé. - User: cho xin menu đi 
+08/12/2026 17:30:01 - Bot: Đây là danh sách hỗ trợ. Bạn có thể gõ nguyên một câu bên dưới để thử.
+
+- chào bot
+- hẹn gặp lại
+- cảm ơn bạn
+- cho mình xin lỗi
+- bạn tên gì
+- hôm nay bạn thế nào
+- bạn làm được gì
+- giúp mình với
+- mình vẫn chưa hiểu
+- nói dễ hiểu hơn
+- cho ví dụ cụ thể
+- chỉ giữ lại ý chính
+- hai cái này khác nhau thế nào
+- mình đang bí ý tưởng
+- chia việc thành từng bước
+- học sao cho nhớ lâu
+- mình khó tập trung
+- mình chán quá
+- hôm nay mình không vui
+- mình có tin vui
+- python báo lỗi
+- thêm vào file mà không ghi đè
+- kể một câu đố
+- python cơ bản
+- json là gì
+- javascript cơ bản
+- học c++ cơ bản
+- thư viện datetime trong python
+- hôm nay ngày mấy
+- hôm qua ngày mấy
+- mai ngày mấy
+- hôm nay thứ mấy
+- hôm qua thứ mấy
+- mai thứ mấy
+- bây giờ là mấy giờ
+- ptit là trường gì
+- ptit có những ngành gì
+- menu
+
+Thử các trạng thái của luật chào
+«xin chào» dùng câu trả lời thường.
+«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.
+«không phải không xin chào» dùng câu phủ định kép.
+«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận. - User: menu 
+08/12/2026 17:32:09 - Bot: Chào bạn nhé. Chúc phần việc còn lại của bạn suôn sẻ! - User: quit
+08/12/2026 17:32:14 - Bot: Mình chưa hiểu ý của bạn. Bạn có thể gõ «menu» để xem mình hỗ trợ gì nhé. - User: meunu
+08/12/2026 17:32:15 - Bot: Bạn có thể chép một câu dưới đây vào khung chat và gửi cho mình.
+
+- chào bot
+- hẹn gặp lại
+- cảm ơn bạn
+- cho mình xin lỗi
+- bạn tên gì
+- hôm nay bạn thế nào
+- bạn làm được gì
+- giúp mình với
+- mình vẫn chưa hiểu
+- nói dễ hiểu hơn
+- cho ví dụ cụ thể
+- chỉ giữ lại ý chính
+- hai cái này khác nhau thế nào
+- mình đang bí ý tưởng
+- chia việc thành từng bước
+- học sao cho nhớ lâu
+- mình khó tập trung
+- mình chán quá
+- hôm nay mình không vui
+- mình có tin vui
+- python báo lỗi
+- thêm vào file mà không ghi đè
+- kể một câu đố
+- python cơ bản
+- json là gì
+- javascript cơ bản
+- học c++ cơ bản
+- thư viện datetime trong python
+- hôm nay ngày mấy
+- hôm qua ngày mấy
+- mai ngày mấy
+- hôm nay thứ mấy
+- hôm qua thứ mấy
+- mai thứ mấy
+- bây giờ là mấy giờ
+- ptit là trường gì
+- ptit có những ngành gì
+- menu
+
+Thử các trạng thái của luật chào
+«xin chào» dùng câu trả lời thường.
+«không xin chào» hoặc «không phải xin chào» dùng câu phủ định.
+«không phải không xin chào» dùng câu phủ định kép.
+«xin chào phải không» hoặc «phải không xin chào» dùng câu hỏi xác nhận. - User: menu
+08/12/2026 17:33:24 - Bot: Chào bạn! Nếu chưa biết bắt đầu từ đâu, thử gõ «bạn làm được gì» nhé. - User: chào
+08/12/2026 17:33:32 - Bot: Mình nhận ra cả «chào bot», «hello» và «xin chào». Nếu muốn thử câu phủ định, gõ «không xin chào» xem mình đáp thế nào. - User: bạn làm được gì 
+08/12/2026 17:33:39 - Bot: Mình chưa hiểu ý của bạn. Bạn có thể gõ «menu» để xem mình hỗ trợ gì nhé. - User: ờ
+08/12/2026 17:36:55 - Bot: Chào bạn! Nếu chưa biết bắt đầu từ đâu, thử gõ «bạn làm được gì» nhé. - User: chào
+08/12/2026 17:37:04 - Bot: Bây giờ là 17 giờ 37 phút 4 giây. - User: mấy giờ rồi fen
