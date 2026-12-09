@@ -3,7 +3,7 @@ from nhan_dien import LUAT, nhan_dien
 from nhan_dien_pd import nhan_dien_pd
 from thoi_gian import *
 
-CAU_KHONG_HIEU = "Mình chưa hiểu ý của bạn. Bạn có thể gõ «menu» để xem mình hỗ trợ gì nhé."
+CAU_KHONG_HIEU = "Mình chưa hiểu ý của bạn. Bạn có thể gõ <<Bạn hỗ trợ gì?>> để xem mình hỗ trợ gì nhé."
 
 HAM_THOI_GIAN = {
     "ngay_hom_nay": ngay_hom_nay,
@@ -28,12 +28,12 @@ def tra_loi(cau_hoi, y_dinh=None, mau=None):
 
     if y_dinh in HAM_THOI_GIAN:
         if trang_thai == "phu_dinh":
-            danh_sach = phan_hoi.get("tra_loi_phu_dinh")
+            danh_sach = phan_hoi.get("phu_dinh")
             if danh_sach:
                 return random.choice(danh_sach)
 
         if trang_thai == "phu_dinh_kep":
-            danh_sach = phan_hoi.get("tra_loi_phu_dinh_kep")
+            danh_sach = phan_hoi.get("phu_dinh_kep")
             if danh_sach:
                 return f"{random.choice(danh_sach)}"
             
@@ -41,9 +41,9 @@ def tra_loi(cau_hoi, y_dinh=None, mau=None):
         return ket_qua
 
     if trang_thai == "phu_dinh_kep":
-        danh_sach = phan_hoi.get("tra_loi_phu_dinh_kep")
+        danh_sach = phan_hoi.get("phu_dinh_kep")
     elif trang_thai == "phu_dinh":
-        danh_sach = phan_hoi.get("tra_loi_phu_dinh")
+        danh_sach = phan_hoi.get("phu_dinh")
     else:
         danh_sach = phan_hoi.get("tra_loi")
 

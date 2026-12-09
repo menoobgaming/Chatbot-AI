@@ -22,7 +22,7 @@ def nhan_dien(cau_hoi):
             tu_mau = set(pt_cau(mau).split())
             ty_le = tinh_diem(tu_hoi, tu_mau)
 
-            if ty_le >= 0.75:
+            if ty_le >= 0.6:
                 if ty_le > diem_cao_nhat or (ty_le == diem_cao_nhat and len(tu_mau) > do_dai_mau_tot):
                     diem_cao_nhat = ty_le
                     do_dai_mau_tot = len(tu_mau)

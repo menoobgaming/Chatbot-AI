@@ -6,7 +6,7 @@ def pt_cau(text):
     text = text.replace("đ", "d")
     text = unicodedata.normalize("NFD", text)
 
-    ky_tu = ",.;:()[]!@#$%^&*_+-=|}{?\"'«»/"
+    ky_tu = ",.;:()[]!@#$%^&*_+-=|}{?\"'«»/<>~`"
     ket_qua = ""
     for i in text:
         if unicodedata.category(i) != "Mn":
