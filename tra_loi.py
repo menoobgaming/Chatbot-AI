@@ -44,12 +44,7 @@ def tra_loi(cau_hoi, y_dinh=None, mau=None):
         danh_sach = phan_hoi.get("tra_loi_phu_dinh_kep")
     elif trang_thai == "phu_dinh":
         danh_sach = phan_hoi.get("tra_loi_phu_dinh")
-    elif trang_thai == "cau_hoi":
-        danh_sach = phan_hoi.get("cau_hoi")
     else:
-        danh_sach = phan_hoi.get("tra_loi")
-
-    if not danh_sach:
         danh_sach = phan_hoi.get("tra_loi")
 
     if not danh_sach:
