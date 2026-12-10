@@ -3,10 +3,10 @@ import unicodedata
 def pt_cau(text):
     text = text.lower().strip()
     text = text.replace("c++", "cpp")
-    text = text.replace("đ", "d")
+    text = text.replace("\u0111", "d") # \u0111 -> đ
     text = unicodedata.normalize("NFD", text)
 
-    ky_tu = ",.;:()[]!@#$%^&*_+-=|}{?\"'«»/<>~`"
+    ky_tu = ",.;:()[]!@#$%^&*_+-=|}{?\"'\u00ab\u00bb/<>~`" # \u00ab là « và \u00bb là »
     ket_qua = ""
     for i in text:
         if unicodedata.category(i) != "Mn":

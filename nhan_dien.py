@@ -1,8 +1,16 @@
 import json
+import os
 from pt_cau import pt_cau
 from tinh_diem import tinh_diem
 
-with open("data/luat.json", "r", encoding="utf-8") as f:
+thu_muc = 'data'
+os.makedirs(thu_muc, exist_ok=True)
+duong_dan = os.path.join(thu_muc, "luat.json")
+    
+che_do = os.O_RDONLY
+ma_file = os.open(duong_dan, che_do)
+
+with os.fdopen(ma_file, "r", encoding="utf-8") as f:
     LUAT = json.load(f)
 
 def nhan_dien(cau_hoi):

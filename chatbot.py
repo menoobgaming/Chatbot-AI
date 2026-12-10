@@ -9,7 +9,7 @@ def main():
         print("=" * 35)
         print(f" {'=' * 10} PYTHON BOT {'=' * 10}")
         print("=" * 35)
-        print("Python Bot: Xin chào! Gõ <<Bạn hỗ trợ gì?>> để xem danh sách câu mẫu")
+        print("Python Bot: Xin chào! Gõ <<Bạn hỗ trợ gì?>> để xem chatbot hỗ trợ gì.")
 
         while True:
             user = input("Bạn: ")
