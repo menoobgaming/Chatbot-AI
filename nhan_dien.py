@@ -3,14 +3,15 @@ import os
 from pt_cau import pt_cau
 from tinh_diem import tinh_diem
 
-thu_muc = 'data'
-os.makedirs(thu_muc, exist_ok=True)
+thu_muc_code = os.path.dirname(os.path.abspath(__file__))
+thu_muc = os.path.join(thu_muc_code, "data")
 duong_dan = os.path.join(thu_muc, "luat.json")
     
 che_do = os.O_RDONLY
 ma_file = os.open(duong_dan, che_do)
 
-with os.fdopen(ma_file, "r", encoding="utf-8") as f:
+with os.fdopen(ma_file, "r", encoding="utf-8-sig") as f:    #BOM (Byte Order Mark) là một dấu ở đầu file. Một số trình soạn thảo thêm dấu này khi lưu file dưới dạng UTF-8 có BOM
+                                                            #Có BOM → Python bỏ qua dấu ở đầu file rồi đọc nội dung.
     LUAT = json.load(f)
 
 def nhan_dien(cau_hoi):

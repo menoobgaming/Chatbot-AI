@@ -1,3 +1,4 @@
+import sys
 from datetime import datetime
 from lich_su import lich_su
 from nhan_dien import nhan_dien
@@ -36,4 +37,10 @@ def main():
 
 
 if __name__ == "__main__":
+    for luong in (sys.stdin, sys.stdout):   #sys.stdin	Luồng đầu vào mà input() dùng để đọc câu bạn nhập.
+                                            #sys.stdout	Luồng đầu ra mà print() dùng để hiển thị câu trả lời.
+        if hasattr(luong, "reconfigure"): #hasattr() là hàm có sẵn trong Python để kiểm tra một đối tượng có thuộc tính hoặc phương thức mang tên nào đó hay không
+            luong.reconfigure(encoding="utf-8") 
+            #reconfigure() đổi bảng mã của luồng hiện tại sang UTF-8. Ở lượt đầu, 
+            #Python dùng UTF-8 để đọc câu như Xin chào. Ở lượt sau, Python dùng UTF-8 để in câu trả lời có dấu.
     main()

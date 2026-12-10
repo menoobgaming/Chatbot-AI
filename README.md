@@ -5,7 +5,7 @@ Chatbot chạy trong terminal. Bot so sánh câu bạn nhập với các câu m�
 ## 1. Cách chạy trong VS Code
 
 1. Cài Python 3 nếu máy chưa có. Bản này đã được chạy thử với Python 3.12.
-2. Giải nén `chatbot(1).zip`. Trong VS Code, chọn **File → Open Folder** và mở thư mục `chatbot` chứa trực tiếp `chatbot.py` và `data/luat.json`. Nếu trình giải nén tạo một thư mục bọc bên ngoài, hãy mở thư mục `chatbot` ở bên trong.
+2. Giải nén `chatbot-da-sua-tuong-thich.zip`. Khi chuyển dự án sang máy khác, hãy chép cả thư mục `chatbot` để giữ đủ các file Python và thư mục `data`. Trong VS Code, chọn **File → Open Folder** và mở thư mục chứa trực tiếp `chatbot.py` và `data/luat.json`.
 3. Chọn **Terminal → New Terminal**. Nếu terminal đang ở thư mục cha, gõ `cd chatbot` để vào thư mục dự án.
 4. Chạy lệnh phù hợp với máy của bạn.
 
@@ -15,6 +15,8 @@ Chatbot chạy trong terminal. Bot so sánh câu bạn nhập với các câu m�
 | macOS hoặc Linux | `python3 --version` | `python3 chatbot.py` |
 
 Nếu `python --version` trên máy hiển thị Python 3, bạn cũng có thể chạy `python chatbot.py`. Bạn có thể chạy ngay sau khi giải nén vì chương trình dùng thư viện có sẵn của Python.
+
+Nếu terminal đang ở thư mục cha, bạn có thể chạy `py .\chatbot\chatbot.py` trên Windows hoặc `python3 ./chatbot/chatbot.py` trên macOS và Linux. Bot tìm thư mục `data` dựa trên vị trí của các file Python trong dự án.
 
 Khi thấy dòng `Bạn:`, nhập một câu rồi nhấn Enter. Hãy thử các câu sau theo thứ tự.
 
@@ -76,15 +78,15 @@ Phần này giải thích 14 hàm. Các số dòng bám theo những file Python
 
 | Dòng | Đoạn mã và cách hoạt động |
 | --- | --- |
-| 1–5 | Nhập `datetime` để lấy thời điểm và nhập các hàm lưu lịch sử, nhận diện, kiểm tra phủ định, trả lời. |
-| 7–12 | `def main():` định nghĩa hàm chạy bot. `try` bao quanh phần in lời mở đầu và vòng trò chuyện để có thể xử lý ngoại lệ. |
-| 14–17 | `while True` lặp liên tục. `input("Bạn: ")` đọc câu nhập. `if not user.strip(): continue` quay lại lượt nhập nếu câu rỗng hoặc toàn khoảng trắng. |
-| 19 | `datetime.now().strftime("%d/%m/%Y %H:%M:%S")` tạo chuỗi thời điểm theo thứ tự ngày, tháng, năm, giờ, phút và giây. |
-| 20–21 | `y_dinh, mau = nhan_dien(user)` nhận hai giá trị. `tra_loi(user, y_dinh, mau)` dùng chúng để tạo câu đáp và trả về `result`. |
-| 23–24 | `lich_su(ngay, result, user)` ghi lượt trò chuyện vào file. Khi hàm ghi xong, `print("Python Bot:", result)` in câu đáp. |
-| 26–29 | Nếu ý định là `tam_biet`, bot kiểm tra phủ định lần nữa. `break` thoát vòng lặp khi trạng thái là `khong_phu_dinh` hoặc `phu_dinh_kep`. Phủ định đơn như `Không tạm biệt` cho phép vòng lặp tiếp tục. |
-| 31–35 | `KeyboardInterrupt` khi nhấn Ctrl+C và `EOFError` khi đầu vào kết thúc đều in lời tạm biệt. Các ngoại lệ khác phát sinh bên trong `main()` được in dưới dạng thông báo lỗi. |
-| 38–39 | `if __name__ == "__main__":` gọi `main()` khi bạn chạy trực tiếp `chatbot.py`. |
+| 1–6 | Nhập `sys` để cấu hình đầu vào và đầu ra, `datetime` để lấy thời điểm, và các hàm lưu lịch sử, nhận diện, kiểm tra phủ định, trả lời. |
+| 8–13 | `def main():` định nghĩa hàm chạy bot. `try` bao quanh phần in lời mở đầu và vòng trò chuyện để có thể xử lý ngoại lệ. |
+| 15–18 | `while True` lặp liên tục. `input("Bạn: ")` đọc câu nhập. `if not user.strip(): continue` quay lại lượt nhập nếu câu rỗng hoặc toàn khoảng trắng. |
+| 20 | `datetime.now().strftime("%d/%m/%Y %H:%M:%S")` tạo chuỗi thời điểm theo thứ tự ngày, tháng, năm, giờ, phút và giây. |
+| 21–22 | `y_dinh, mau = nhan_dien(user)` nhận hai giá trị. `tra_loi(user, y_dinh, mau)` dùng chúng để tạo câu đáp và trả về `result`. |
+| 24–25 | `lich_su(ngay, result, user)` ghi lượt trò chuyện vào file. Khi hàm ghi xong, `print("Python Bot:", result)` in câu đáp. |
+| 27–30 | Nếu ý định là `tam_biet`, bot kiểm tra phủ định lần nữa. `break` thoát vòng lặp khi trạng thái là `khong_phu_dinh` hoặc `phu_dinh_kep`. Phủ định đơn như `Không tạm biệt` cho phép vòng lặp tiếp tục. |
+| 32–36 | `KeyboardInterrupt` khi nhấn Ctrl+C và `EOFError` khi đầu vào kết thúc đều in lời tạm biệt. Các ngoại lệ khác phát sinh bên trong `main()` được in dưới dạng thông báo lỗi. |
+| 39–44 | Khi bạn chạy trực tiếp `chatbot.py`, `reconfigure()` đặt `sys.stdin` và `sys.stdout` thành UTF-8 nếu luồng hỗ trợ phương thức này. Sau đó `main()` bắt đầu vòng trò chuyện. |
 
 ### `pt_cau(text)` trong `pt_cau.py`
 
@@ -124,8 +126,8 @@ Ví dụ, câu `Không xin chào` có 3 từ khác nhau, mẫu `xin chào` có 2
 
 | Dòng | Đoạn mã và cách hoạt động |
 | --- | --- |
-| 6–8 | Khi module được import, `os.makedirs(..., exist_ok=True)` bảo đảm thư mục `data` tồn tại. `os.path.join()` ghép đường dẫn đến `luat.json`. Đường dẫn được tính từ thư mục hiện tại của terminal. |
-| 10–14 | `os.open(..., os.O_RDONLY)` mở file để đọc. `os.fdopen(..., "r", encoding="utf-8")` tạo đối tượng đọc văn bản. `json.load(f)` chuyển JSON thành dictionary `LUAT`. `with` đóng file sau khi đọc. |
+| 6–8 | `os.path.abspath(__file__)` lấy đường dẫn tuyệt đối của `nhan_dien.py`. `os.path.dirname()` lấy thư mục chứa file. `os.path.join()` ghép thư mục đó với `data` và `luat.json`. |
+| 10–14 | `os.open(..., os.O_RDONLY)` mở file để đọc. `os.fdopen(..., "r", encoding="utf-8-sig")` đọc được văn bản UTF-8 kể cả khi có dấu BOM đầu file. `json.load(f)` chuyển JSON thành dictionary `LUAT`. `with` đóng file sau khi đọc. |
 | 17–21 | Chuẩn hóa `cau_hoi`, tách từ bằng `.split()` rồi chuyển sang `set`. Nếu câu sau chuẩn hóa rỗng, trả `(None, None)`. |
 | 23–26 | Đặt ý định và mẫu tốt nhất là `None`, điểm cao nhất và số từ của mẫu tốt nhất là `0`. |
 | 28–31 | `for key, value in LUAT.items()` duyệt từng ý định. Vòng bên trong duyệt `value["mau"]`, chuẩn hóa từng mẫu thành tập từ và gọi `tinh_diem()`. |
@@ -181,23 +183,23 @@ Với `y_dinh = "ngay_hom_nay"`, `ham()` chạy `ngay_hom_nay()` và trả chu�
 
 ### Các hàm trong `thoi_gian.py`
 
-`date.today()` lấy ngày theo máy đang chạy bot. `timedelta(days=1)` biểu diễn một ngày để cộng hoặc trừ. Dictionary `ten_thu` ở dòng 3–11 đổi tên thứ tiếng Anh sang tiếng Việt, chẳng hạn `Monday` thành `Thứ Hai`.
+`date.today()` lấy ngày theo máy đang chạy bot. `timedelta(days=1)` biểu diễn một ngày để cộng hoặc trừ. `weekday()` trả về số từ `0` cho thứ Hai đến `6` cho Chủ Nhật. Tuple `ten_thu` ở dòng 3–11 dùng số đó làm vị trí để lấy tên thứ tiếng Việt trên mọi thiết lập ngôn ngữ.
 
 | Hàm và dòng | Đoạn mã và cách hoạt động |
 | --- | --- |
 | `ngay_hom_nay()` · 13–15 | Lấy `date.today()`. Chèn `.day`, `.month` và `.year` vào câu trả lời bằng f-string. |
 | `ngay_hom_qua()` · 17–19 | Trừ `timedelta(days=1)` khỏi hôm nay rồi định dạng ngày, tháng và năm của hôm qua. |
 | `ngay_mai()` · 21–23 | Cộng `timedelta(days=1)` vào hôm nay rồi định dạng ngày, tháng và năm của ngày mai. |
-| `thu_hom_nay()` · 25–27 | `strftime("%A")` lấy tên đầy đủ của thứ trong tuần. `ten_thu[thu]` tra bản tiếng Việt. |
-| `thu_hom_qua()` · 29–31 | Trừ một ngày, lấy tên thứ bằng `strftime('%A')`, rồi tra `ten_thu`. |
-| `thu_mai()` · 33–35 | Cộng một ngày, lấy tên thứ bằng `strftime('%A')`, rồi tra `ten_thu`. |
+| `thu_hom_nay()` · 25–27 | Lấy số thứ của hôm nay bằng `weekday()` rồi tra `ten_thu[thu]`. |
+| `thu_hom_qua()` · 29–31 | Trừ một ngày, lấy số thứ bằng `weekday()`, rồi tra `ten_thu`. |
+| `thu_mai()` · 33–35 | Cộng một ngày, lấy số thứ bằng `weekday()`, rồi tra `ten_thu`. |
 | `thoi_gian()` · 37–39 | `datetime.now()` lấy thời điểm hiện tại. `.hour`, `.minute` và `.second` lấy các phần để ghép thành câu đáp. |
 
 ### `lich_su(ngay, bot, user)` trong `lich_su.py`
 
 | Dòng | Đoạn mã và cách hoạt động |
 | --- | --- |
-| 3–6 | Hàm nhận thời điểm, câu bot đáp và câu người dùng nhập. `os.makedirs()` bảo đảm thư mục `data` tồn tại. `os.path.join()` ghép đường dẫn `data/lich_su.txt`. |
+| 3–6 | Hàm nhận thời điểm, câu bot đáp và câu người dùng nhập. `__file__` giúp tìm thư mục `data` cạnh `lich_su.py`. `os.makedirs()` tạo thư mục khi cần và `os.path.join()` ghép đường dẫn đến `lich_su.txt`. |
 | 8 | `os.O_WRONLY` mở để ghi, `os.O_CREAT` tạo file nếu chưa có, `os.O_APPEND` ghi nối tiếp ở cuối. Dấu `\|` kết hợp các cờ mở file. |
 | 9 | `os.open(duong_dan, che_do)` trả về `ma_file`, một số nguyên đại diện cho file đang mở ở hệ điều hành. Mã hiện tại gọi `os.open()` bằng hai đối số. |
 | 11 | `os.fdopen(ma_file, "a", encoding="utf-8")` cho đối tượng `f` để ghi văn bản tiếng Việt. `with` tự đóng file khi ra khỏi khối. |
@@ -230,9 +232,8 @@ Mở `data/luat.json` và tìm ý định cần sửa. Ví dụ sau minh họa c
 | Hiện tượng | Cách kiểm tra |
 | --- | --- |
 | Terminal báo không tìm thấy `py`, `python3` hoặc `python` | Kiểm tra Python 3 đã được cài, rồi mở terminal mới và thử lệnh cho hệ điều hành của bạn. |
-| `FileNotFoundError` với `data/luat.json` | Chuyển terminal vào đúng thư mục chứa `chatbot.py` và kiểm tra `data/luat.json` đã được giải nén. Vì `nhan_dien.py` mở file ngay khi import, lỗi này xảy ra trước khi `main()` bắt đầu. |
+| `FileNotFoundError` với `data/luat.json` | Giải nén toàn bộ ZIP và kiểm tra `data/luat.json` nằm trong thư mục `data` cạnh các file Python. Vì `nhan_dien.py` mở file ngay khi import, lỗi này xảy ra trước khi `main()` bắt đầu. |
 | `JSONDecodeError` sau khi chỉnh luật | Kiểm tra dấu phẩy, ngoặc và chuỗi. Có thể chạy `python3 -m json.tool data/luat.json` hoặc `py -m json.tool data/luat.json` để tìm vị trí báo lỗi. |
-| Tiếng Việt trong file bị lỗi | Kiểm tra mã hóa ở góc dưới bên phải VS Code và lưu `.py`, `.json`, `.txt` bằng UTF-8. Nếu chỉ terminal hiển thị lỗi, thử chạy `python3 -X utf8 chatbot.py` hoặc `py -X utf8 chatbot.py` trong terminal hỗ trợ UTF-8. |
+| Tiếng Việt hiển thị sai | Dùng terminal hỗ trợ UTF-8, chẳng hạn terminal tích hợp của VS Code hoặc Windows Terminal. Khi sửa file, kiểm tra mã hóa ở góc dưới bên phải VS Code và lưu `.py`, `.json`, `.txt` bằng UTF-8. Khi chuyển hướng đầu vào từ file, dùng file văn bản UTF-8. |
 | Bot chọn ý định lạ cho một câu dài | Đối chiếu câu nhập với danh sách `mau` và phần giải thích `count` trong `tinh_diem.py`. Điều kiện ở dòng 7 có thể cộng điểm cho cả từ không trùng. |
 
-Đã chạy thử 15 lượt trò chuyện trên Python 3.12, kiểm tra cả 7 hàm ngày giờ và xác nhận chatbot thoát sau câu `Tạm biệt`. Trên bản giải nén để thử, bot ghi thêm vào cuối file lịch sử đã có và tự tạo file lịch sử khi cần.

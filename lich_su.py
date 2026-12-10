@@ -1,7 +1,12 @@
 import os
 
 def lich_su(ngay, bot, user):
-    thu_muc = "data"
+    thu_muc = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data") #để ghi lịch sử đúng chỗ dù chạy từ thư mục khác.
+    	#__file__	Đường dẫn của file Python hiện tại, tức lich_su.py.
+    	#os.path.abspath(__file__)	Lấy đường dẫn tuyệt đối của file, ví dụ D:\DuAn\chatbot\lich_su.py.
+    	#os.path.dirname(...)	Lấy thư mục chứa file, còn lại D:\DuAn\chatbot.
+        #os.path.join(..., "data")	Nối thêm data, tạo thành D:\DuAn\chatbot\data. join() tự dùng dấu phân cách phù hợp với hệ điều hành.
+        
     os.makedirs(thu_muc, exist_ok=True) #os.makedirs(..., exist_ok=True) tạo thư mục khi cần và dùng lại thư mục nếu đã có.
     duong_dan = os.path.join(thu_muc, "lich_su.txt")
     
